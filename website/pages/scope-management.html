@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scope Management — FVPRL | CIS 385 Final Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/charts.css">
+  <link rel="stylesheet" href="../css/verbatim.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Project sections navigation">
+  <a class="sidebar-brand" href="../index.html">
+    <div class="brand-mark" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <span class="brand-title">FVPRL Plan</span>
+      <span class="brand-subtitle">CIS 385 • UFV Final Project</span>
+    </div>
+  </a>
+  <div class="sidebar-search-wrap">
+    <input type="search" class="sidebar-search" data-sidebar-search placeholder="Jump to section..." aria-label="Filter navigation sections">
+  </div>
+  <nav class="sidebar-nav">
+    <span class="nav-group-label">Sections (14)</span>
+    <a class="nav-link" href="../index.html"><span class="nav-index">00</span><span class="nav-label">Executive Dashboard</span></a><a class="nav-link" href="../pages/project-charter.html" title="Project Charter"><span class="nav-index tabular-nums">01</span><span class="nav-label">Project Charter</span></a><a class="nav-link" href="../pages/pre-initiation-tasks-checklist.html" title="Pre-Initiation Tasks Checklist"><span class="nav-index tabular-nums">02</span><span class="nav-label">Pre-Initiation Tasks Checklist</span></a><a class="nav-link" href="../pages/organizational-context-and-methodology.html" title="Organizational Context and Methodology"><span class="nav-index tabular-nums">03</span><span class="nav-label">Organizational Context and Methodology</span></a><a class="nav-link" href="../pages/scope-management.html" aria-current="page" title="Scope Management"><span class="nav-index tabular-nums">04</span><span class="nav-label">Scope Management</span></a><a class="nav-link" href="../pages/time-and-schedule-management.html" title="Time and Schedule Management"><span class="nav-index tabular-nums">05</span><span class="nav-label">Time and Schedule Management</span></a><a class="nav-link" href="../pages/cost-management.html" title="Cost Management"><span class="nav-index tabular-nums">06</span><span class="nav-label">Cost Management</span></a><a class="nav-link" href="../pages/stakeholder-management.html" title="Stakeholder Management"><span class="nav-index tabular-nums">07</span><span class="nav-label">Stakeholder Management</span></a><a class="nav-link" href="../pages/quality-management.html" title="Quality Management"><span class="nav-index tabular-nums">08</span><span class="nav-label">Quality Management</span></a><a class="nav-link" href="../pages/human-resource-management.html" title="Human Resource Management"><span class="nav-index tabular-nums">09</span><span class="nav-label">Human Resource Management</span></a><a class="nav-link" href="../pages/risk-management.html" title="Risk Management"><span class="nav-index tabular-nums">10</span><span class="nav-label">Risk Management</span></a><a class="nav-link" href="../pages/swot-analysis.html" title="SWOT Analysis"><span class="nav-index tabular-nums">11</span><span class="nav-label">SWOT Analysis</span></a><a class="nav-link" href="../pages/communication-management-plan.html" title="Communication Management Plan"><span class="nav-index tabular-nums">12</span><span class="nav-label">Communication Management Plan</span></a><a class="nav-link" href="../pages/closing.html" title="Closing"><span class="nav-index tabular-nums">13</span><span class="nav-label">Closing</span></a><a class="nav-link" href="../pages/references.html" title="References"><span class="nav-index tabular-nums">14</span><span class="nav-label">References</span></a>
+  </nav>
+  <div class="sidebar-footer">
+    <strong>Darshpreet Singh (300167783)</strong>
+    CIS 385, AB1 • Kevin Renso<br>
+    University of the Fraser Valley
+  </div>
+</aside>
+<div class="sidebar-backdrop" aria-hidden="true"></div>
+    <div class="main-column">
+      <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill"></div></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" class="menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Dashboard</a><span aria-hidden="true">/</span><span class="current">Scope Management</span></nav>
+  </div>
+  <div class="topbar-right">
+    <span class="pill pill-sage topbar-hide-sm"><span class="pill-dot"></span>Fall 2030 Target</span>
+    <a class="btn btn-sage topbar-hide-sm" href="#read-more-divider" data-read-more-jump>Jump to Verbatim Text ↓</a>
+  </div>
+</header>
+      <main id="main-content" class="page-container">
+        <header class="page-header">
+  <div class="page-header-copy">
+    <span class="eyebrow">Section 04 of 14 • FVPRL Final Project Plan</span>
+    <h1 class="page-title">Scope Management</h1>
+  </div>
+  <div class="meta-pills">
+    <span class="pill pill-sage tabular-nums">12 Blocks</span>
+    <span class="pill tabular-nums">2 Tables</span>
+    <span class="pill tabular-nums">655 Words</span>
+  </div>
+</header>
+
+<section class="visual-cards-layer" aria-label="Visual analytics and summary cards">
+  <div class="bento-grid">
+  <article class="bento-card bento-card-sage kpi-card col-span-4">
+    <span class="kpi-label">WBS Work Packages</span>
+    <div class="kpi-value tabular-nums">23</div>
+    <span class="kpi-sub">Organized across 5 PMI Process Groups (W1–W5)</span>
+  </article>
+  <article class="bento-card kpi-card col-span-4">
+    <span class="kpi-label">Direct WBS Baseline</span>
+    <div class="kpi-value tabular-nums">$1,860.0M</div>
+    <span class="kpi-sub">Plus $140.0M contingency &amp; management reserves = $2.0B</span>
+  </article>
+  <article class="bento-card kpi-card col-span-4">
+    <span class="kpi-label">Executing Share</span>
+    <div class="kpi-value tabular-nums">75.5%</div>
+    <span class="kpi-sub">$1,509.0M across W3.1–W3.8 implementation packages</span>
+  </article>
+  <article class="bento-card col-span-6">
+    <div class="card-header"><div><h2 class="card-title">Budget by Process Group</h2><p class="card-caption">Click any slice or legend item to inspect share</p></div></div>
+    <div class="chart-container" data-chart="donut" data-config="{&quot;title&quot;: &quot;WBS Budget by Process Group&quot;, &quot;centerValue&quot;: &quot;$1.86B&quot;, &quot;centerLabel&quot;: &quot;WBS Baseline&quot;, &quot;items&quot;: [{&quot;label&quot;: &quot;Initiating&quot;, &quot;value&quot;: 12.0, &quot;display&quot;: &quot;$12.0M&quot;}, {&quot;label&quot;: &quot;Planning&quot;, &quot;value&quot;: 262.0, &quot;display&quot;: &quot;$262.0M&quot;}, {&quot;label&quot;: &quot;Executing&quot;, &quot;value&quot;: 1509.0, &quot;display&quot;: &quot;$1,509.0M&quot;}, {&quot;label&quot;: &quot;Monitoring &amp; controlling&quot;, &quot;value&quot;: 73.0, &quot;display&quot;: &quot;$73.0M&quot;}, {&quot;label&quot;: &quot;Closing&quot;, &quot;value&quot;: 4.0, &quot;display&quot;: &quot;$4.0M&quot;}]}"></div>
+  </article>
+  <article class="bento-card col-span-6">
+    <div class="card-header">
+      <div><h2 class="card-title">Top 8 WBS Packages by Budget</h2><p class="card-caption">Highest capital work packages ($M CAD)</p></div>
+      <button type="button" class="btn btn-ghost btn-sm" data-hbar-sort>Sort: Original</button>
+    </div>
+    <div class="chart-container" data-chart="hbar" data-config="{&quot;items&quot;: [{&quot;label&quot;: &quot;W3.1 Core Lab &amp; AI Centre&quot;, &quot;value&quot;: 496.5, &quot;display&quot;: &quot;$496.5M&quot;}, {&quot;label&quot;: &quot;W3.6 Air Sensors (35k) &amp; Wastewater&quot;, &quot;value&quot;: 265.0, &quot;display&quot;: &quot;$265.0M&quot;}, {&quot;label&quot;: &quot;W3.5 CL3 Instruments &amp; GPU Cluster&quot;, &quot;value&quot;: 210.0, &quot;display&quot;: &quot;$210.0M&quot;}, {&quot;label&quot;: &quot;W3.7 30 Clinic Upgrades &amp; Pharma…&quot;, &quot;value&quot;: 195.0, &quot;display&quot;: &quot;$195.0M&quot;}, {&quot;label&quot;: &quot;W3.2 Hubs&quot;, &quot;value&quot;: 163.5, &quot;display&quot;: &quot;$163.5M&quot;}, {&quot;label&quot;: &quot;W3.4 Spiral Software Cycles 1-4…&quot;, &quot;value&quot;: 105.0, &quot;display&quot;: &quot;$105.0M&quot;}, {&quot;label&quot;: &quot;W2.4 Design &amp; permitting&quot;, &quot;value&quot;: 104.0, &quot;display&quot;: &quot;$104.0M&quot;}, {&quot;label&quot;: &quot;W2.2 Land Search &amp; Site Acquisition&quot;, &quot;value&quot;: 98.5, &quot;display&quot;: &quot;$98.5M&quot;}]}"></div>
+  </article>
+</div>
+<div class="bento-grid"><article class="bento-card col-span-12">
+  <div class="card-header">
+    <div>
+      <h2 class="card-title">Complete Work Breakdown Structure (WBS)</h2>
+      <p class="card-caption">Filter and sort all 23 work packages by process group, owner, or budget • Click any column header to sort</p>
+    </div>
+    <div class="card-header-actions">
+      <span class="pill tabular-nums" data-table-count="tbl-wbs">24 rows</span>
+      <button type="button" class="btn btn-ghost btn-sm" data-table-export="tbl-wbs">Export CSV ↓</button>
+    </div>
+  </div>
+  <div class="table-toolbar">
+    <div class="table-search-group">
+      <input type="search" class="table-search" data-table-search="tbl-wbs" placeholder="Search rows by keyword, ID, owner, or figure..." aria-label="Filter Complete Work Breakdown Structure (WBS)">
+      <button type="button" class="btn btn-ghost btn-sm" data-table-clear="tbl-wbs">Clear</button>
+    </div>
+    <div class="filter-pills"><button type="button" class="filter-pill is-active" data-table-filter="tbl-wbs" data-filter-value="all" aria-pressed="true">All</button><button type="button" class="filter-pill" data-table-filter="tbl-wbs" data-filter-value="initiating" aria-pressed="false">Initiating</button><button type="button" class="filter-pill" data-table-filter="tbl-wbs" data-filter-value="planning" aria-pressed="false">Planning</button><button type="button" class="filter-pill" data-table-filter="tbl-wbs" data-filter-value="executing" aria-pressed="false">Executing</button><button type="button" class="filter-pill" data-table-filter="tbl-wbs" data-filter-value="monitoring" aria-pressed="false">Monitoring</button><button type="button" class="filter-pill" data-table-filter="tbl-wbs" data-filter-value="closing" aria-pressed="false">Closing</button></div>
+  </div>
+  <div class="table-scroll">
+    <table class="ledger-table" id="tbl-wbs">
+      <thead><tr><th>WBS ID</th><th>Work Package</th><th>Process Group</th><th>Owner</th><th>Budget ($M)</th></tr></thead>
+      <tbody><tr data-row-filter="w1.1 pre-initiation &amp; business case initiating lead pm $4.5"><td class="tabular-nums">W1.1</td><td>Pre-Initiation &amp; Business Case</td><td>Initiating</td><td>Lead PM</td><td class="tabular-nums">$4.5</td></tr><tr data-row-filter="w1.2 project charter &amp; authorization initiating exec. champion (mandigo) $2.0"><td class="tabular-nums">W1.2</td><td>Project Charter &amp; Authorization</td><td>Initiating</td><td>Exec. Champion (Mandigo)</td><td class="tabular-nums">$2.0</td></tr><tr data-row-filter="w1.3 stakeholder register &amp; dripa initiating indigenous liaison $5.5"><td class="tabular-nums">W1.3</td><td>Stakeholder Register &amp; DRIPA</td><td>Initiating</td><td>Indigenous Liaison</td><td class="tabular-nums">$5.5</td></tr><tr data-row-filter="w2.1 master pmp, wbs &amp; requirements planning lead pm $12.0"><td class="tabular-nums">W2.1</td><td>Master PMP, WBS &amp; Requirements</td><td>Planning</td><td>Lead PM</td><td class="tabular-nums">$12.0</td></tr><tr data-row-filter="w2.2 land search &amp; site acquisition planning real estate director $98.5"><td class="tabular-nums">W2.2</td><td>Land Search &amp; Site Acquisition</td><td>Planning</td><td>Real Estate Director</td><td class="tabular-nums">$98.5</td></tr><tr data-row-filter="w2.3 procurement &amp; bc bid rfps planning procurement director $14.0"><td class="tabular-nums">W2.3</td><td>Procurement &amp; BC Bid RFPs</td><td>Planning</td><td>Procurement Director</td><td class="tabular-nums">$14.0</td></tr><tr data-row-filter="w2.4 design &amp; permitting planning chief architect $104.0"><td class="tabular-nums">W2.4</td><td>Design &amp; permitting</td><td>Planning</td><td>Chief Architect</td><td class="tabular-nums">$104.0</td></tr><tr data-row-filter="w2.5 fippa &amp; clinic data mous planning privacy &amp; legal $8.5"><td class="tabular-nums">W2.5</td><td>FIPPA &amp; Clinic Data MOUs</td><td>Planning</td><td>Privacy &amp; Legal</td><td class="tabular-nums">$8.5</td></tr><tr data-row-filter="w2.6 hr &amp; office setup planning hr &amp; talent director $25.0"><td class="tabular-nums">W2.6</td><td>HR &amp; Office Setup</td><td>Planning</td><td>HR &amp; Talent Director</td><td class="tabular-nums">$25.0</td></tr><tr data-row-filter="w3.1 core lab &amp; ai centre executing construction director $496.5"><td class="tabular-nums">W3.1</td><td>Core Lab &amp; AI Centre</td><td>Executing</td><td>Construction Director</td><td class="tabular-nums">$496.5</td></tr><tr data-row-filter="w3.2 hubs executing construction director $163.5"><td class="tabular-nums">W3.2</td><td>Hubs</td><td>Executing</td><td>Construction Director</td><td class="tabular-nums">$163.5</td></tr><tr data-row-filter="w3.3 environmental, solar &amp; riparian (if needed) executing env. compliance lead $15.0"><td class="tabular-nums">W3.3</td><td>Environmental, Solar &amp; Riparian (if needed)</td><td>Executing</td><td>Env. Compliance Lead</td><td class="tabular-nums">$15.0</td></tr><tr data-row-filter="w3.4 spiral software cycles 1-4 (ai) executing chief ai architect $105.0"><td class="tabular-nums">W3.4</td><td class="tabular-nums">Spiral Software Cycles 1-4 (AI)</td><td>Executing</td><td>Chief AI Architect</td><td class="tabular-nums">$105.0</td></tr><tr data-row-filter="w3.5 cl3 instruments &amp; gpu cluster executing lab ops &amp; it lead $210.0"><td class="tabular-nums">W3.5</td><td class="tabular-nums">CL3 Instruments &amp; GPU Cluster</td><td>Executing</td><td>Lab Ops &amp; IT Lead</td><td class="tabular-nums">$210.0</td></tr><tr data-row-filter="w3.6 air sensors (35k) &amp; wastewater executing surveillance director $265.0"><td class="tabular-nums">W3.6</td><td class="tabular-nums">Air Sensors (35k) &amp; Wastewater</td><td>Executing</td><td>Surveillance Director</td><td class="tabular-nums">$265.0</td></tr><tr data-row-filter="w3.7 30 clinic upgrades &amp; pharma r&amp;d executing clinical/pharma lead $195.0"><td class="tabular-nums">W3.7</td><td class="tabular-nums">30 Clinic Upgrades &amp; Pharma R&amp;D</td><td>Executing</td><td>Clinical/Pharma Lead</td><td class="tabular-nums">$195.0</td></tr><tr data-row-filter="w3.8 wave 3 staffing &amp; outreach executing hr &amp; comms directors $59.0"><td class="tabular-nums">W3.8</td><td class="tabular-nums">Wave 3 Staffing &amp; Outreach</td><td>Executing</td><td>HR &amp; Comms Directors</td><td class="tabular-nums">$59.0</td></tr><tr data-row-filter="w4.1 evm controls, qa &amp; risk tracking monitoring &amp; controlling pmo controls &amp; qa $26.0"><td class="tabular-nums">W4.1</td><td>EVM Controls, QA &amp; Risk Tracking</td><td>Monitoring &amp; controlling</td><td>PMO Controls &amp; QA</td><td class="tabular-nums">$26.0</td></tr><tr data-row-filter="w4.2 multi-gate phac, iso &amp; pen-test monitoring &amp; controlling quality/biosafety off. $42.0"><td class="tabular-nums">W4.2</td><td>Multi-Gate PHAC, ISO &amp; Pen-Test</td><td>Monitoring &amp; controlling</td><td>Quality/Biosafety Off.</td><td class="tabular-nums">$42.0</td></tr><tr data-row-filter="w4.3 outbreak drills &amp; project buffer monitoring &amp; controlling clinical ops lead $5.0"><td class="tabular-nums">W4.3</td><td>Outbreak Drills &amp; Project Buffer</td><td>Monitoring &amp; controlling</td><td>Clinical Ops Lead</td><td class="tabular-nums">$5.0</td></tr><tr data-row-filter="w5.1 fall 2030 launch &amp; ufv handover closing op. champion (fehr) $2.5"><td class="tabular-nums">W5.1</td><td class="tabular-nums">Fall 2030 Launch &amp; UFV Handover</td><td>Closing</td><td>Op. Champion (Fehr)</td><td class="tabular-nums">$2.5</td></tr><tr data-row-filter="w5.2 closeout, lien release &amp; audits closing finance/proc. director $1.0"><td class="tabular-nums">W5.2</td><td>Closeout, Lien Release &amp; Audits</td><td>Closing</td><td>Finance/Proc. Director</td><td class="tabular-nums">$1.0</td></tr><tr data-row-filter="w5.3 lessons learned &amp; closure closing lead pm $0.5"><td class="tabular-nums">W5.3</td><td>Lessons Learned &amp; Closure</td><td>Closing</td><td>Lead PM</td><td class="tabular-nums">$0.5</td></tr><tr data-row-filter="total 23 work packages ($1,860m bac + $140m reserves)   $1,860.0"><td>TOTAL</td><td class="tabular-nums">23 Work Packages ($1,860M BAC + $140M Reserves)</td><td></td><td></td><td class="tabular-nums">$1,860.0</td></tr></tbody>
+    </table>
+  </div>
+</article></div>
+</section>
+
+<div id="read-more-divider" class="read-more-divider" role="region" aria-label="Read More verbatim section control">
+  <div class="read-more-copy">
+    <h2>Read More — Full Verbatim Source Section</h2>
+    <p>100% unaltered word-for-word text, tables, and visuals from the submitted CIS 385 project plan.</p>
+  </div>
+  <div class="read-more-actions">
+    <a class="btn btn-primary" href="#verbatim-content" data-read-more-jump>Read Full Section ↓</a>
+    <button type="button" class="btn btn-ghost" data-read-more-toggle aria-expanded="true" aria-controls="verbatim-content">Collapse Verbatim Section</button>
+  </div>
+</div>
+
+<article id="verbatim-content" class="verbatim-shell" aria-label="Verbatim document content">
+  <div class="verbatim-banner ui-only-meta">
+    <span class="pill pill-sage">100% Verbatim Source Copy</span>
+    <button type="button" class="btn btn-ghost" data-jump-visuals>Back to Visual Summary ↑</button>
+  </div>
+  <div class="verbatim-document">
+    <h2>Scope Management</h2>
+<p>First, the lab will build and runs an AI clinical forecasting platform. Second, this will implement and install multiple indicators in different buildings that will include the sensors, automated municipal wastewater surveillance sensors that will send the data to the lab for processing and detecting the alien viruses and other microorganisms (BCCDC, 2026b). The reason behind the installation of the sensors in the municipality wastewater system is that people shed the viruses into sewage water many days before they feel sick because of that virus, hence lab will get to know early that people in specific region will going sick with unknown virus (Corchis-Scott et al., 2026). Third, this project will install the biological border, and it will be made up of 35000 Wi-Fi connected indoor air pathogens sensors. When a sensor will detect elevated airborne pathogen in the air then this will send the message to the lab and then lab will take the proactive actions (ASHRAE, 2023).</p>
+<h3>Process Groups and Deliverables</h3>
+<div class="verbatim-table-wrap"><table class="verbatim-table"><thead><tr><th></th><th>Process Group</th><th>Phases</th><th>Timeline</th><th>WBS Packages &amp; Budget Allocation</th><th>Deliverables</th></tr></thead><tbody><tr><td>1.</td><td>Initiating</td><td>Concept Phase</td><td>Jan 2027 - Apr 2027 (Months 0.0 - 3.0)</td><td>W1.1, W1.2, W1.3 - $12.0M (0.6%)</td><td>Business Case; Formal Project Charter; Stakeholder Register</td></tr><tr><td>2.</td><td>Planning</td><td>Development Phase</td><td>Apr 2027 - Mar 2028 (Months 3.0 - 13.6)</td><td>W2.1- W2.6 - $262.0M (13.1%)</td><td>Integrated Plan; 100% WBS &amp; Requirements; Approved FIPPA</td></tr><tr><td>3.</td><td>Executing</td><td>Implementation Phase</td><td>Oct 2027 - Feb 2030 (Months 9.0 - 37.3)</td><td>W3.1 - W3.8 - $1,509.0M (75.5%)</td><td>AI Data Center; Spiral AI Software (Cycles 1-4); 35,000 Air Sensors, 85 Wastewater Nodes; 30 Clinics Upgraded;</td></tr><tr><td>4.</td><td>Monitoring &amp; controlling</td><td>Spans All Phases (Peak Certification 2030)</td><td>Jul 2027 - Sep 2030 (Months 5.5 - 44.0)</td><td>W4.1 - W4.3 - $73.0M (3.7%) + $140.0M Reserves (7.0%)</td><td>Weekly Status &amp; Progress Reports</td></tr><tr><td>5.</td><td>Closing</td><td>Close-Out Phase</td><td>Sep 2030 - Dec 2030 (Months 44.0 - 47.6)</td><td>W5.1 - W5.3 - $4.0M (0.2%)</td><td>Fall 2030 Opening Ceremony (Sep 3, 2030); Handover to Dr. Fehr &amp; $5M/yr OpEx Budget; Lessons</td></tr></tbody></table></div>
+<h3>Work Breakdown Structure</h3>
+<p>WBS Work Packages, Ownership &amp; Budget</p>
+<div class="verbatim-table-wrap"><table class="verbatim-table"><thead><tr><th>WBS ID</th><th>Work Package</th><th>Process Group</th><th>Owner</th><th>Budget ($M)</th></tr></thead><tbody><tr><td>W1.1</td><td>Pre-Initiation &amp; Business Case</td><td>Initiating</td><td>Lead PM</td><td>$4.5</td></tr><tr><td>W1.2</td><td>Project Charter &amp; Authorization</td><td>Initiating</td><td>Exec. Champion (Mandigo)</td><td>$2.0</td></tr><tr><td>W1.3</td><td>Stakeholder Register &amp; DRIPA</td><td>Initiating</td><td>Indigenous Liaison</td><td>$5.5</td></tr><tr><td>W2.1</td><td>Master PMP, WBS &amp; Requirements</td><td>Planning</td><td>Lead PM</td><td>$12.0</td></tr><tr><td>W2.2</td><td>Land Search &amp; Site Acquisition</td><td>Planning</td><td>Real Estate Director</td><td>$98.5</td></tr><tr><td>W2.3</td><td>Procurement &amp; BC Bid RFPs</td><td>Planning</td><td>Procurement Director</td><td>$14.0</td></tr><tr><td>W2.4</td><td>Design &amp; permitting</td><td>Planning</td><td>Chief Architect</td><td>$104.0</td></tr><tr><td>W2.5</td><td>FIPPA &amp; Clinic Data MOUs</td><td>Planning</td><td>Privacy &amp; Legal</td><td>$8.5</td></tr><tr><td>W2.6</td><td>HR &amp; Office Setup</td><td>Planning</td><td>HR &amp; Talent Director</td><td>$25.0</td></tr><tr><td>W3.1</td><td>Core Lab &amp; AI Centre</td><td>Executing</td><td>Construction Director</td><td>$496.5</td></tr><tr><td>W3.2</td><td>Hubs</td><td>Executing</td><td>Construction Director</td><td>$163.5</td></tr><tr><td>W3.3</td><td>Environmental, Solar &amp; Riparian (if needed)</td><td>Executing</td><td>Env. Compliance Lead</td><td>$15.0</td></tr><tr><td>W3.4</td><td>Spiral Software Cycles 1- 4 (AI)</td><td>Executing</td><td>Chief AI Architect</td><td>$105.0</td></tr><tr><td>W3.5</td><td>CL3 Instruments &amp; GPU Cluster</td><td>Executing</td><td>Lab Ops &amp; IT Lead</td><td>$210.0</td></tr><tr><td>W3.6</td><td>Air Sensors (35k) &amp; Wastewater</td><td>Executing</td><td>Surveillance Director</td><td>$265.0</td></tr><tr><td>W3.7</td><td>30 Clinic Upgrades &amp; Pharma R&amp;D</td><td>Executing</td><td>Clinical/Pharma Lead</td><td>$195.0</td></tr><tr><td>W3.8</td><td>Wave 3 Staffing &amp; Outreach</td><td>Executing</td><td>HR &amp; Comms Directors</td><td>$59.0</td></tr><tr><td>W4.1</td><td>EVM Controls, QA &amp; Risk Tracking</td><td>Monitoring &amp; controlling</td><td>PMO Controls &amp; QA</td><td>$26.0</td></tr><tr><td>W4.2</td><td>Multi-Gate PHAC, ISO &amp; Pen-Test</td><td>Monitoring &amp; controlling</td><td>Quality/Biosafety Off.</td><td>$42.0</td></tr><tr><td>W4.3</td><td>Outbreak Drills &amp; Project Buffer</td><td>Monitoring &amp; controlling</td><td>Clinical Ops Lead</td><td>$5.0</td></tr><tr><td>W5.1</td><td>Fall 2030 Launch &amp; UFV Handover</td><td>Closing</td><td>Op. Champion (Fehr)</td><td>$2.5</td></tr><tr><td>W5.2</td><td>Closeout, Lien Release &amp; Audits</td><td>Closing</td><td>Finance/Proc. Director</td><td>$1.0</td></tr><tr><td>W5.3</td><td>Lessons Learned &amp; Closure</td><td>Closing</td><td>Lead PM</td><td>$0.5</td></tr><tr><td>TOTAL</td><td>23 Work Packages ($1,860M BAC + $140M Reserves)</td><td></td><td></td><td>$1,860.0</td></tr></tbody></table></div>
+<p>Sources: Process Groups, WBS &amp; Fall 2030 launch (Renso); Champions Mandigo &amp;</p>
+<p>Fehr (UFV, 2025b, n.d.-a); DRIPA (Hudson, 2020); BC Bid RFPs (Province of British</p>
+<p>Columbia, 2026b); CL2/CL3 &amp; PHAC standards (PHAC, 2022, 2025); FIPPA (1996);</p>
+<p>ISO standards (CertBetter, 2026).</p>
+<p>Note: Work package budgets are just estimated amounts randomly.</p>
+  </div>
+</article>
+
+<nav aria-label="Section pagination" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:0.5rem;">
+  <a class="btn btn-ghost" href="organizational-context-and-methodology.html">← Previous Section</a>
+  <a class="btn btn-primary" href="time-and-schedule-management.html">Next Section →</a>
+</nav>
+      </main>
+      <footer class="site-footer">
+        <span>Fraser Valley Preparedness Research Lab (FVPRL) • CIS 385 Final Project Plan</span>
+        <span>Darshpreet Singh (300167783) • University of the Fraser Valley</span>
+      </footer>
+    </div>
+  </div>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/read-more.js" defer></script>
+  <script src="../js/svg-charts.js" defer></script>
+  <script src="../js/table-tools.js" defer></script>
+  <script src="../js/lightbox.js" defer></script>
+</body>
+</html>

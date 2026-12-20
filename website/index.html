@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Dashboard — FVPRL | CIS 385 Final Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/charts.css">
+  <link rel="stylesheet" href="css/verbatim.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Project sections navigation">
+  <a class="sidebar-brand" href="index.html">
+    <div class="brand-mark" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <span class="brand-title">FVPRL Plan</span>
+      <span class="brand-subtitle">CIS 385 • UFV Final Project</span>
+    </div>
+  </a>
+  <div class="sidebar-search-wrap">
+    <input type="search" class="sidebar-search" data-sidebar-search placeholder="Jump to section..." aria-label="Filter navigation sections">
+  </div>
+  <nav class="sidebar-nav">
+    <span class="nav-group-label">Sections (14)</span>
+    <a class="nav-link" href="index.html" aria-current="page"><span class="nav-index">00</span><span class="nav-label">Executive Dashboard</span></a><a class="nav-link" href="pages/project-charter.html" title="Project Charter"><span class="nav-index tabular-nums">01</span><span class="nav-label">Project Charter</span></a><a class="nav-link" href="pages/pre-initiation-tasks-checklist.html" title="Pre-Initiation Tasks Checklist"><span class="nav-index tabular-nums">02</span><span class="nav-label">Pre-Initiation Tasks Checklist</span></a><a class="nav-link" href="pages/organizational-context-and-methodology.html" title="Organizational Context and Methodology"><span class="nav-index tabular-nums">03</span><span class="nav-label">Organizational Context and Methodology</span></a><a class="nav-link" href="pages/scope-management.html" title="Scope Management"><span class="nav-index tabular-nums">04</span><span class="nav-label">Scope Management</span></a><a class="nav-link" href="pages/time-and-schedule-management.html" title="Time and Schedule Management"><span class="nav-index tabular-nums">05</span><span class="nav-label">Time and Schedule Management</span></a><a class="nav-link" href="pages/cost-management.html" title="Cost Management"><span class="nav-index tabular-nums">06</span><span class="nav-label">Cost Management</span></a><a class="nav-link" href="pages/stakeholder-management.html" title="Stakeholder Management"><span class="nav-index tabular-nums">07</span><span class="nav-label">Stakeholder Management</span></a><a class="nav-link" href="pages/quality-management.html" title="Quality Management"><span class="nav-index tabular-nums">08</span><span class="nav-label">Quality Management</span></a><a class="nav-link" href="pages/human-resource-management.html" title="Human Resource Management"><span class="nav-index tabular-nums">09</span><span class="nav-label">Human Resource Management</span></a><a class="nav-link" href="pages/risk-management.html" title="Risk Management"><span class="nav-index tabular-nums">10</span><span class="nav-label">Risk Management</span></a><a class="nav-link" href="pages/swot-analysis.html" title="SWOT Analysis"><span class="nav-index tabular-nums">11</span><span class="nav-label">SWOT Analysis</span></a><a class="nav-link" href="pages/communication-management-plan.html" title="Communication Management Plan"><span class="nav-index tabular-nums">12</span><span class="nav-label">Communication Management Plan</span></a><a class="nav-link" href="pages/closing.html" title="Closing"><span class="nav-index tabular-nums">13</span><span class="nav-label">Closing</span></a><a class="nav-link" href="pages/references.html" title="References"><span class="nav-index tabular-nums">14</span><span class="nav-label">References</span></a>
+  </nav>
+  <div class="sidebar-footer">
+    <strong>Darshpreet Singh (300167783)</strong>
+    CIS 385, AB1 • Kevin Renso<br>
+    University of the Fraser Valley
+  </div>
+</aside>
+<div class="sidebar-backdrop" aria-hidden="true"></div>
+    <div class="main-column">
+      <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill"></div></div>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" class="menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><span class="current">Executive Dashboard</span></nav>
+  </div>
+  <div class="topbar-right">
+    <span class="pill pill-sage topbar-hide-sm"><span class="pill-dot"></span>Fall 2030 Target</span>
+    <a class="btn btn-primary topbar-hide-sm" href="pages/project-charter.html">Open Project Charter →</a>
+  </div>
+</header>
+      <main id="main-content" class="page-container">
+        <section class="page-header">
+  <div class="page-header-copy">
+    <span class="eyebrow">CIS 385, AB1 • Project Management • University of the Fraser Valley</span>
+    <h1 class="hero-title">Fraser Valley Preparedness <span class="accent-word">Research Lab</span></h1>
+    <p class="page-subtitle">Executive Project Plan Dashboard — Darshpreet Singh (300167783) • Instructor: Kevin Renso • 19 December 2026</p>
+  </div>
+  <div class="meta-pills">
+    <span class="pill pill-sage"><span class="pill-dot"></span>$2.0B CapEx + $50M OpEx</span>
+    <span class="pill tabular-nums">47.57 Mo PERT</span>
+    <span class="pill tabular-nums">14 Plan Sections</span>
+  </div>
+</section>
+
+<section class="bento-grid" aria-label="Primary executive KPIs">
+  <a class="bento-card bento-card-sage bento-card-interactive kpi-card col-span-3" href="pages/cost-management.html">
+    <div class="kpi-top"><span class="kpi-label">Authorized Funding</span><span class="pill pill-sage">100% Reconciled</span></div>
+    <div class="kpi-value tabular-nums">$2.05B CAD</div>
+    <span class="kpi-sub">$2.0B capital gift + $50M 10-yr operating grant ($5M/yr)</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/time-and-schedule-management.html">
+    <div class="kpi-top"><span class="kpi-label">Schedule Baseline</span><span class="pill">13 Critical</span></div>
+    <div class="kpi-value tabular-nums">47.57 Mo</div>
+    <span class="kpi-sub">Jan 4, 2027 start • Sep 3, 2030 opening • Dec 18, 2030 close</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/scope-management.html">
+    <div class="kpi-top"><span class="kpi-label">Scope &amp; WBS</span><span class="pill">5 Groups</span></div>
+    <div class="kpi-value tabular-nums">23 Packages</div>
+    <span class="kpi-sub">$1,860.0M direct WBS + $140.0M contingency &amp; reserves</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/risk-management.html">
+    <div class="kpi-top"><span class="kpi-label">Quantified Risk EMV</span><span class="pill pill-critical">10 Risks</span></div>
+    <div class="kpi-value tabular-nums">$139.45M</div>
+    <span class="kpi-sub">Fully covered by $140.0M contingency &amp; management reserve</span>
+  </a>
+</section>
+
+<section class="bento-grid" aria-label="Operational and governance KPIs">
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/pre-initiation-tasks-checklist.html">
+    <div class="kpi-top"><span class="kpi-label">Business Case NPV</span><span class="pill pill-sage">3% Bond Rate</span></div>
+    <div class="kpi-value tabular-nums">+$2.85B</div>
+    <span class="kpi-sub">Evaluated across 7 pre-initiation governance gates</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/human-resource-management.html">
+    <div class="kpi-top"><span class="kpi-label">Peak Staffing Plan</span><span class="pill">CAP-07</span></div>
+    <div class="kpi-value tabular-nums">185 FTEs</div>
+    <span class="kpi-sub">$112.49M 4-year HR budget (528.5+ FTE-Yrs across 3 waves)</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/scope-management.html">
+    <div class="kpi-top"><span class="kpi-label">Surveillance Footprint</span><span class="pill">Regional</span></div>
+    <div class="kpi-value tabular-nums">35,000+</div>
+    <span class="kpi-sub">35,000 air sensors • 85 wastewater nodes • 30 partner clinics</span>
+  </a>
+  <a class="bento-card bento-card-interactive kpi-card col-span-3" href="pages/stakeholder-management.html">
+    <div class="kpi-top"><span class="kpi-label">Governance &amp; Sponsors</span><span class="pill">DRIPA / FIPPA</span></div>
+    <div class="kpi-value tabular-nums">10 Groups</div>
+    <span class="kpi-sub">Dual UFV champions + Stó:lō Nation, PHAC &amp; Fraser Health</span>
+  </a>
+</section>
+
+<section class="bento-grid" aria-label="Financial and scope analytics">
+  <article class="bento-card col-span-6">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Capital Expenditure Allocation ($2.0B CAD)</h2>
+        <p class="card-caption">Reconciled 100% — click any slice or legend row to inspect</p>
+      </div>
+      <a class="pill" href="pages/cost-management.html">Cost Plan →</a>
+    </div>
+    <div class="chart-container" data-chart="donut" data-config="{&quot;title&quot;: &quot;Capital Expenditure Allocation&quot;, &quot;centerValue&quot;: &quot;$2.0B&quot;, &quot;centerLabel&quot;: &quot;100% CapEx&quot;, &quot;items&quot;: [{&quot;label&quot;: &quot;CAP-03 Facilities Construction…&quot;, &quot;value&quot;: 660.0, &quot;display&quot;: &quot;$660.0M (33.00%)&quot;}, {&quot;label&quot;: &quot;CAP-04 Lab Instruments, AI…&quot;, &quot;value&quot;: 315.0, &quot;display&quot;: &quot;$315.0M (15.75%)&quot;}, {&quot;label&quot;: &quot;CAP-05 Air Sensors &amp; Wastewater…&quot;, &quot;value&quot;: 265.0, &quot;display&quot;: &quot;$265.0M (13.25%)&quot;}, {&quot;label&quot;: &quot;CAP-06 Clinical Surge &amp; Pharma…&quot;, &quot;value&quot;: 195.0, &quot;display&quot;: &quot;$195.0M (9.75%)&quot;}, {&quot;label&quot;: &quot;CAP-12 Contingency &amp; Management…&quot;, &quot;value&quot;: 140.0, &quot;display&quot;: &quot;$140.0M (7.00%)&quot;}, {&quot;label&quot;: &quot;CAP-07 Team HR, Salaries (incl.…&quot;, &quot;value&quot;: 112.48, &quot;display&quot;: &quot;$112.5M (5.62%)&quot;}, {&quot;label&quot;: &quot;Other CAP Accounts &amp; Reserves&quot;, &quot;value&quot;: 312.52, &quot;display&quot;: &quot;$312.5M (15.6%)&quot;}]}"></div>
+  </article>
+
+  <article class="bento-card col-span-6">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">WBS Budget by Process Group</h2>
+        <p class="card-caption">Direct WBS baseline ($1,860.0M CAD)</p>
+      </div>
+      <div class="card-header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" data-hbar-sort>Sort: Original</button>
+        <a class="pill" href="pages/scope-management.html">WBS →</a>
+      </div>
+    </div>
+    <div class="chart-container" data-chart="hbar" data-config="{&quot;items&quot;: [{&quot;label&quot;: &quot;Initiating&quot;, &quot;value&quot;: 12.0, &quot;display&quot;: &quot;$12.0M&quot;}, {&quot;label&quot;: &quot;Planning&quot;, &quot;value&quot;: 262.0, &quot;display&quot;: &quot;$262.0M&quot;}, {&quot;label&quot;: &quot;Executing&quot;, &quot;value&quot;: 1509.0, &quot;display&quot;: &quot;$1,509.0M&quot;}, {&quot;label&quot;: &quot;Monitoring &amp; controlling&quot;, &quot;value&quot;: 73.0, &quot;display&quot;: &quot;$73.0M&quot;}, {&quot;label&quot;: &quot;Closing&quot;, &quot;value&quot;: 4.0, &quot;display&quot;: &quot;$4.0M&quot;}]}"></div>
+  </article>
+
+  <article class="bento-card col-span-6">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Top 6 Quantified Risks by EMV ($M)</h2>
+        <p class="card-caption">Deep olive marks high-exposure risks (≥ $10.0M EMV)</p>
+      </div>
+      <div class="card-header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" data-hbar-sort>Sort: Original</button>
+        <a class="pill" href="pages/risk-management.html">Risk Register →</a>
+      </div>
+    </div>
+    <div class="chart-container" data-chart="hbar" data-config="{&quot;items&quot;: [{&quot;label&quot;: &quot;R01 CL3 Commissioning / PHAC…&quot;, &quot;value&quot;: 25.5, &quot;display&quot;: &quot;$25.50M (30%)&quot;, &quot;critical&quot;: true}, {&quot;label&quot;: &quot;R03 Construction &amp; Lab Cost…&quot;, &quot;value&quot;: 21.0, &quot;display&quot;: &quot;$21.00M (35%)&quot;, &quot;critical&quot;: true}, {&quot;label&quot;: &quot;R02 Clinic Data Agreement…&quot;, &quot;value&quot;: 16.8, &quot;display&quot;: &quot;$16.80M (40%)&quot;, &quot;critical&quot;: true}, {&quot;label&quot;: &quot;R04 Shortage of AI, Software…&quot;, &quot;value&quot;: 14.4, &quot;display&quot;: &quot;$14.40M (45%)&quot;, &quot;critical&quot;: true}, {&quot;label&quot;: &quot;R05 Privacy Breach or…&quot;, &quot;value&quot;: 14.25, &quot;display&quot;: &quot;$14.25M (15%)&quot;, &quot;critical&quot;: true}, {&quot;label&quot;: &quot;R06 False Outbreak Alert or…&quot;, &quot;value&quot;: 12.0, &quot;display&quot;: &quot;$12.00M (25%)&quot;, &quot;critical&quot;: true}]}"></div>
+  </article>
+
+  <article class="bento-card col-span-6">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">10-Year Operating Grant Allocation ($50.0M)</h2>
+        <p class="card-caption">Guaranteed $5.0M/year OpEx (2031–2040) — click to inspect</p>
+      </div>
+      <a class="pill" href="pages/cost-management.html">OpEx Details →</a>
+    </div>
+    <div class="chart-container" data-chart="donut" data-config="{&quot;title&quot;: &quot;10-Year Operating Expenditure&quot;, &quot;centerValue&quot;: &quot;$50.0M&quot;, &quot;centerLabel&quot;: &quot;10-Yr OpEx&quot;, &quot;items&quot;: [{&quot;label&quot;: &quot;OPX-01 Core Scientific…&quot;, &quot;value&quot;: 24.5, &quot;display&quot;: &quot;$24.50M (49.0%)&quot;}, {&quot;label&quot;: &quot;OPX-02 CL3 HVAC, Recertification…&quot;, &quot;value&quot;: 8.8, &quot;display&quot;: &quot;$8.80M (17.6%)&quot;}, {&quot;label&quot;: &quot;OPX-03 AI Cluster Maintenance…&quot;, &quot;value&quot;: 6.2, &quot;display&quot;: &quot;$6.20M (12.4%)&quot;}, {&quot;label&quot;: &quot;OPX-04 Sensor Calibration…&quot;, &quot;value&quot;: 5.4, &quot;display&quot;: &quot;$5.40M (10.8%)&quot;}, {&quot;label&quot;: &quot;OPX-05 ISO 9001/15189/27001…&quot;, &quot;value&quot;: 1.85, &quot;display&quot;: &quot;$1.85M (3.7%)&quot;}, {&quot;label&quot;: &quot;OPX-06 National Outreach, Mktg.…&quot;, &quot;value&quot;: 1.75, &quot;display&quot;: &quot;$1.75M (3.5%)&quot;}, {&quot;label&quot;: &quot;OPX-07 Admin Ops, Office Supplies…&quot;, &quot;value&quot;: 1.5, &quot;display&quot;: &quot;$1.50M (3.0%)&quot;}]}"></div>
+  </article>
+
+  <article class="bento-card col-span-12">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Interactive CPM Schedule Timeline (Months 0–48)</h2>
+        <p class="card-caption">Filter critical vs. non-critical work packages • Hover any bar for exact schedule window</p>
+      </div>
+      <div class="card-header-actions">
+        <div class="filter-pills">
+          <button type="button" class="filter-pill is-active" data-gantt-filter="all" aria-pressed="true">All (23)</button>
+          <button type="button" class="filter-pill" data-gantt-filter="critical" aria-pressed="false">Critical Only (13)</button>
+          <button type="button" class="filter-pill" data-gantt-filter="non-critical" aria-pressed="false">Non-Critical (10)</button>
+        </div>
+        <a class="pill" href="pages/time-and-schedule-management.html">Full Schedule →</a>
+      </div>
+    </div>
+    <div class="chart-container" data-chart="gantt" data-config="{&quot;title&quot;: &quot;CPM Schedule Timeline&quot;, &quot;maxMonth&quot;: 48, &quot;items&quot;: [{&quot;label&quot;: &quot;W1.1 Pre-Initiation…&quot;, &quot;start&quot;: 0.0, &quot;end&quot;: 2.0, &quot;critical&quot;: true, &quot;badge&quot;: &quot;2.0m&quot;}, {&quot;label&quot;: &quot;W1.2 Project Charter…&quot;, &quot;start&quot;: 2.0, &quot;end&quot;: 3.0, &quot;critical&quot;: true, &quot;badge&quot;: &quot;1.0m&quot;}, {&quot;label&quot;: &quot;W1.3 Stakeholder Register…&quot;, &quot;start&quot;: 2.0, &quot;end&quot;: 3.0, &quot;critical&quot;: true, &quot;badge&quot;: &quot;1.0m&quot;}, {&quot;label&quot;: &quot;W2.1 Master PMP, WBS…&quot;, &quot;start&quot;: 3.0, &quot;end&quot;: 5.5, &quot;critical&quot;: true, &quot;badge&quot;: &quot;2.5m&quot;}, {&quot;label&quot;: &quot;W2.2 Land Search &amp; Site…&quot;, &quot;start&quot;: 3.0, &quot;end&quot;: 7.08, &quot;critical&quot;: false, &quot;badge&quot;: &quot;4.1m&quot;}, {&quot;label&quot;: &quot;W2.3 Procurement &amp; BC Bid RFPs&quot;, &quot;start&quot;: 5.5, &quot;end&quot;: 8.5, &quot;critical&quot;: true, &quot;badge&quot;: &quot;3.0m&quot;}, {&quot;label&quot;: &quot;W2.4 CL2/CL3 Design…&quot;, &quot;start&quot;: 8.5, &quot;end&quot;: 13.58, &quot;critical&quot;: true, &quot;badge&quot;: &quot;5.1m&quot;}, {&quot;label&quot;: &quot;W2.5 FIPPA PIA &amp; Clinic Data…&quot;, &quot;start&quot;: 5.5, &quot;end&quot;: 9.0, &quot;critical&quot;: false, &quot;badge&quot;: &quot;3.5m&quot;}, {&quot;label&quot;: &quot;W2.6 Wave 1-2 HR &amp; Office Setup&quot;, &quot;start&quot;: 3.0, &quot;end&quot;: 6.5, &quot;critical&quot;: false, &quot;badge&quot;: &quot;3.5m&quot;}, {&quot;label&quot;: &quot;W3.1 Core CL2/CL3 Lab &amp; AI…&quot;, &quot;start&quot;: 13.58, &quot;end&quot;: 32.75, &quot;critical&quot;: true, &quot;badge&quot;: &quot;19.2m&quot;}, {&quot;label&quot;: &quot;W3.2 Satellite Abbotsford…&quot;, &quot;start&quot;: 13.58, &quot;end&quot;: 29.66, &quot;critical&quot;: false, &quot;badge&quot;: &quot;16.1m&quot;}, {&quot;label&quot;: &quot;W3.3 Environmental, Solar…&quot;, &quot;start&quot;: 13.58, &quot;end&quot;: 27.66, &quot;critical&quot;: false, &quot;badge&quot;: &quot;14.1m&quot;}, {&quot;label&quot;: &quot;W3.4 Spiral Software Cycles…&quot;, &quot;start&quot;: 9.0, &quot;end&quot;: 25.08, &quot;critical&quot;: false, &quot;badge&quot;: &quot;16.1m&quot;}, {&quot;label&quot;: &quot;W3.5 CL3 Instruments &amp; GPU…&quot;, &quot;start&quot;: 32.75, &quot;end&quot;: 37.33, &quot;critical&quot;: true, &quot;badge&quot;: &quot;4.6m&quot;}, {&quot;label&quot;: &quot;W3.6 Air Sensors (35k)…&quot;, &quot;start&quot;: 9.0, &quot;end&quot;: 27.17, &quot;critical&quot;: false, &quot;badge&quot;: &quot;18.2m&quot;}, {&quot;label&quot;: &quot;W3.7 30 Clinic Upgrades…&quot;, &quot;start&quot;: 25.08, &quot;end&quot;: 34.25, &quot;critical&quot;: false, &quot;badge&quot;: &quot;9.2m&quot;}, {&quot;label&quot;: &quot;W3.8 Wave 3 Staffing &amp; Outreach&quot;, &quot;start&quot;: 29.66, &quot;end&quot;: 36.74, &quot;critical&quot;: false, &quot;badge&quot;: &quot;7.1m&quot;}, {&quot;label&quot;: &quot;W4.1 EVM Controls, QA &amp; Risk…&quot;, &quot;start&quot;: 5.5, &quot;end&quot;: 43.5, &quot;critical&quot;: false, &quot;badge&quot;: &quot;38.0m&quot;}, {&quot;label&quot;: &quot;W4.2 Multi-Gate PHAC, ISO…&quot;, &quot;start&quot;: 37.33, &quot;end&quot;: 41.41, &quot;critical&quot;: true, &quot;badge&quot;: &quot;4.1m&quot;}, {&quot;label&quot;: &quot;W4.3 Outbreak Drills…&quot;, &quot;start&quot;: 41.41, &quot;end&quot;: 43.99, &quot;critical&quot;: true, &quot;badge&quot;: &quot;2.6m&quot;}, {&quot;label&quot;: &quot;W5.1 Fall 2030 Launch &amp; UFV…&quot;, &quot;start&quot;: 43.99, &quot;end&quot;: 44.99, &quot;critical&quot;: true, &quot;badge&quot;: &quot;1.0m&quot;}, {&quot;label&quot;: &quot;W5.2 Closeout, Lien Release…&quot;, &quot;start&quot;: 44.99, &quot;end&quot;: 47.04, &quot;critical&quot;: true, &quot;badge&quot;: &quot;2.0m&quot;}, {&quot;label&quot;: &quot;W5.3 Lessons Learned &amp; Closure&quot;, &quot;start&quot;: 47.04, &quot;end&quot;: 47.57, &quot;critical&quot;: true, &quot;badge&quot;: &quot;0.5m&quot;}]}"></div>
+  </article>
+</section>
+
+<section class="bento-grid" aria-label="Milestones and leadership spotlight">
+  <article class="bento-card col-span-12">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Key Project Milestones (2027–2030)</h2>
+        <p class="card-caption">Four official authorization, procurement, launch, and closure dates from the Charter &amp; Gantt</p>
+      </div>
+      <a class="pill" href="pages/closing.html">Closure Plan →</a>
+    </div>
+    <div class="milestone-track">
+      <div class="milestone-step">
+        <span class="milestone-date">Jan 4, 2027</span>
+        <span class="milestone-name">Project Start</span>
+        <span class="milestone-detail">Pre-initiation gates, Business Case (+$2.85B NPV) &amp; Charter authorization.</span>
+      </div>
+      <div class="milestone-step">
+        <span class="milestone-date">Jun 15, 2027</span>
+        <span class="milestone-name">Procurement Launch</span>
+        <span class="milestone-detail">BC Bid RFPs, CL2/CL3 architecture permitting &amp; FIPPA clinic MOUs.</span>
+      </div>
+      <div class="milestone-step">
+        <span class="milestone-date">Sep 3, 2030</span>
+        <span class="milestone-name">Fall 2030 Opening</span>
+        <span class="milestone-detail">Month 43.99 handover of labs, AI forecasting platform &amp; sensor network to UFV.</span>
+      </div>
+      <div class="milestone-step">
+        <span class="milestone-date">Dec 18, 2030</span>
+        <span class="milestone-name">Final CPA Closure</span>
+        <span class="milestone-detail">Month 47.57 PERT closeout, contract holdback release &amp; final audit.</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="bento-card col-span-12">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Dual Project Champions Spotlight</h2>
+        <p class="card-caption">Click either portrait to open the light-mode zoom viewer</p>
+      </div>
+      <a class="pill" href="pages/stakeholder-management.html">Stakeholders →</a>
+    </div>
+    <div class="champion-grid">
+      <div class="champion-mini">
+  <img class="champion-avatar" src="assets/images/fig-002.jpg" width="391" height="319" alt="Dr. James Mandigo (UFV, 2025)." data-lightbox data-caption="Dr. James Mandigo (UFV, 2025).">
+  <div>
+    <strong style="display:block;font-size:0.88rem;color:#1A1D10;">Dr. James Mandigo — Executive Project Champion &amp; Sponsor</strong>
+    <span style="font-size:0.78rem;color:#454933;line-height:1.4;display:block;margin-top:2px;">UFV President and Vice-Chancellor serving as Executive Project Champion and Sponsor for FVPRL.</span>
+  </div>
+</div><div class="champion-mini">
+  <img class="champion-avatar" src="assets/images/fig-003.jpg" width="250" height="300" alt="Dr. Garry Fehr (University of the Fraser Valley, n.d.-b)" data-lightbox data-caption="Dr. Garry Fehr (University of the Fraser Valley, n.d.-b)">
+  <div>
+    <strong style="display:block;font-size:0.88rem;color:#1A1D10;">Dr. Garry Fehr — Operational Research Champion</strong>
+    <span style="font-size:0.78rem;color:#454933;line-height:1.4;display:block;margin-top:2px;">UFV Associate Vice-President, Research and Graduate Studies serving as Operational Research Champion for FVPRL.</span>
+  </div>
+</div>
+    </div>
+  </article>
+</section>
+
+<section class="bento-grid" aria-label="Project plan sections directory">
+  <div class="bento-card col-span-12" style="gap:1rem;">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title" style="font-size:1.2rem;">Complete Project Plan Directory</h2>
+        <p class="card-caption">Every section pairs interactive visual Bento analytics above &ldquo;Read More&rdquo; with 100% verbatim source text below</p>
+      </div>
+      <span class="pill pill-sage tabular-nums" data-dir-count>14 of 14 Sections</span>
+    </div>
+    <div class="table-toolbar">
+      <div class="table-search-group">
+        <input type="search" class="table-search" data-dir-search placeholder="Search all 14 project sections..." aria-label="Search project sections">
+      </div>
+      <div class="filter-pills">
+        <button type="button" class="filter-pill is-active" data-dir-filter="all" aria-pressed="true">All (14)</button>
+        <button type="button" class="filter-pill" data-dir-filter="core" aria-pressed="false">Core Plans</button>
+        <button type="button" class="filter-pill" data-dir-filter="tables" aria-pressed="false">With Tables</button>
+        <button type="button" class="filter-pill" data-dir-filter="visuals" aria-pressed="false">With Visuals</button>
+      </div>
+    </div>
+  </div>
+  <a class="bento-card section-dir-card col-span-4" href="pages/project-charter.html" data-dir-card data-tags="all tables core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">01</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Project Charter</h3>
+    <p class="card-caption tabular-nums">20 blocks • 1 table • 650 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/pre-initiation-tasks-checklist.html" data-dir-card data-tags="all tables core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">02</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Pre-Initiation Tasks Checklist</h3>
+    <p class="card-caption tabular-nums">4 blocks • 2 tables • 166 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/organizational-context-and-methodology.html" data-dir-card data-tags="all tables core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">03</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Organizational Context and Methodology</h3>
+    <p class="card-caption tabular-nums">19 blocks • 1 table • 456 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/scope-management.html" data-dir-card data-tags="all tables core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">04</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Scope Management</h3>
+    <p class="card-caption tabular-nums">12 blocks • 2 tables • 655 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/time-and-schedule-management.html" data-dir-card data-tags="all tables visuals core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">05</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Time and Schedule Management</h3>
+    <p class="card-caption tabular-nums">14 blocks • 2 tables • 1 visual • 631 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/cost-management.html" data-dir-card data-tags="all tables core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">06</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Cost Management</h3>
+    <p class="card-caption tabular-nums">10 blocks • 2 tables • 337 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/stakeholder-management.html" data-dir-card data-tags="all tables visuals core">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">07</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Stakeholder Management</h3>
+    <p class="card-caption tabular-nums">14 blocks • 1 table • 2 visuals • 355 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/quality-management.html" data-dir-card data-tags="all">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">08</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Quality Management</h3>
+    <p class="card-caption tabular-nums">10 blocks • 0 tables • 202 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/human-resource-management.html" data-dir-card data-tags="all tables">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">09</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Human Resource Management</h3>
+    <p class="card-caption tabular-nums">12 blocks • 1 table • 450 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/risk-management.html" data-dir-card data-tags="all tables">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">10</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Risk Management</h3>
+    <p class="card-caption tabular-nums">6 blocks • 1 table • 282 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/swot-analysis.html" data-dir-card data-tags="all">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">11</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">SWOT Analysis</h3>
+    <p class="card-caption tabular-nums">9 blocks • 0 tables • 149 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-4" href="pages/communication-management-plan.html" data-dir-card data-tags="all">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">12</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Communication Management Plan</h3>
+    <p class="card-caption tabular-nums">15 blocks • 0 tables • 221 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-6" href="pages/closing.html" data-dir-card data-tags="all">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">13</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">Closing</h3>
+    <p class="card-caption tabular-nums">2 blocks • 0 tables • 44 words</p>
+  </div>
+</a><a class="bento-card section-dir-card col-span-6" href="pages/references.html" data-dir-card data-tags="all">
+  <div class="card-header">
+    <span class="dir-badge tabular-nums">14</span>
+    <span class="dir-arrow" aria-hidden="true">→</span>
+  </div>
+  <div>
+    <h3 class="card-title">References</h3>
+    <p class="card-caption tabular-nums">28 blocks • 0 tables • 543 words</p>
+  </div>
+</a>
+</section>
+      </main>
+      <footer class="site-footer">
+        <span>Fraser Valley Preparedness Research Lab (FVPRL) • CIS 385 Final Project Plan</span>
+        <span>Darshpreet Singh (300167783) • University of the Fraser Valley</span>
+      </footer>
+    </div>
+  </div>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/read-more.js" defer></script>
+  <script src="js/svg-charts.js" defer></script>
+  <script src="js/table-tools.js" defer></script>
+  <script src="js/lightbox.js" defer></script>
+</body>
+</html>

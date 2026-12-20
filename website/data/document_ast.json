@@ -1,0 +1,6750 @@
+{
+  "source_docx": "CIS385_Final_Project_Plan_DarshpreetSingh_300167783.pdf",
+  "front_matter": [
+    "Final Project Plan - Fraser Valley Preparedness Research Lab",
+    "Darshpreet Singh (300167783)",
+    "Department of School of Computing, University of the Fraser Valley",
+    "CIS 385, AB1, Project Management",
+    "Kevin Renso",
+    "19 December 2026",
+    "Dashboard (Website):"
+  ],
+  "split_heading_level": 1,
+  "section_count": 14,
+  "visual_count": 3,
+  "footnotes": {},
+  "sections": [
+    {
+      "index": 1,
+      "title": "Project Charter",
+      "slug": "project-charter",
+      "blocks": [
+        {
+          "top": 74.38999999999999,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 4,
+          "text": "Project Charter"
+        },
+        {
+          "top": 100.72000000000003,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 4,
+          "text": "Project Overview"
+        },
+        {
+          "top": 116.92499999999995,
+          "type": "table",
+          "page": 4,
+          "rows": [
+            [
+              {
+                "text": "Charter Element",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Official FVPRL Authorization Specification",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Project Title",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fraser Valley Preparedness Research Lab (FVPRL)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Start Date / Opening / Close",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Start: January 4, 2027, | Target Opening Day: September 3, 2030 (Fall 2030) | Closure: December 18, 2030 (47.57 Months PERT)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Authorized Funding Envelope",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exactly $2,000,000,000.00 CAD one-time capital gift plus $5,000,000.00/year guaranteed operating grant for 10 years ($50,000,000.00 total) (Renso, 2026)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Executive Sponsor / Champion",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Dr. James Mandigo, President and Vice- Chancellor, University of the Fraser Valley (UFV, 2025b)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Operational Champion",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Dr. Garry Fehr, Associate Vice-President, Research and Graduate Studies, UFV (UFV, n.d.-a)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 454.16999999999996,
+          "type": "paragraph",
+          "page": 4,
+          "text": "Fraser Valley Preparedness Research Lab is the permanent, university based, and biomedical intelligence center, which will be hosted by the UFV. It will be built from the CAD 2,000,000,000.00 of capital expenditure and operational expenditure of $5,000,000.00 per year for 10 years. This will build the Canada's first unified, early warning, indoor bioaerosol defense, and viral protein discovery ecosystem that will be effective to prevent the next pandemic. This facility will be open on September 3, 2030. Then lab will use the AI models to learn the protein structure of the new virus and then find the solution to prevent it from spreading and in this way, vaccines can be made quickly once lab researchers will get to know about the protein structure. To make this possible 240,000 square foot of floor space will contain the compute services, on which AI models will be run."
+        },
+        {
+          "top": 625.97,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 4,
+          "text": "Purpose Of This Project"
+        },
+        {
+          "top": 641.72,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 4,
+          "text": "Why there is need to build this project?"
+        },
+        {
+          "top": 665.49,
+          "type": "paragraph",
+          "page": 4,
+          "text": "During 2020 pandemic, covid-19 pandemic decrease the gross domestic product of Canada by 11.5%, and this was the steep drop and Canada lost billions of dollars. Meanwhile, whole world faced the loss because of this pandemic. (PBO, 2020)."
+        },
+        {
+          "top": 74.22000000000003,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 5,
+          "text": "Characteristics Of This Project"
+        },
+        {
+          "top": 95.79999999999995,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Unique purpose"
+        },
+        {
+          "top": 111.81999999999994,
+          "type": "paragraph",
+          "page": 5,
+          "text": "FVPRL is connected to the rural healthcare operations across the Fraser valley region and with world class biological border. Most projects that are made to prevent pandemic, are built to research on the vaccines, only installing the sensors to the sewage system, and constructing more equipments like the ventilators. Whereas, this project will collect data from residential buildings, sewage system, use that data to run in the AI models to detect the alien virus and its growth patterns. Then it also include sending the data on time to all local clinics for arranging the nurses and supplies. So, this project is all together a comprehensive solution to prevent the next pandemic because it is integrating the all the data sources, lab to process data, and clinics that needs this data."
+        },
+        {
+          "top": 259.84000000000003,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Temporary Nature"
+        },
+        {
+          "top": 275.62,
+          "type": "paragraph",
+          "page": 5,
+          "text": "Although the lab will operate for many decades, but the construction, land purchase work, software development, and financing the project are temporary, it will start on January 4, 2027, open on September 3, 2030, and final administration will close on December 18, 2030."
+        },
+        {
+          "top": 340.87,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Progressive Elaboration"
+        },
+        {
+          "top": 356.64,
+          "type": "paragraph",
+          "page": 5,
+          "text": "We will refine the technical specifications, cost estimates, procurement plans as we will progress through the project (Renso, 2026)."
+        },
+        {
+          "top": 394.14,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Primary sponsor"
+        },
+        {
+          "top": 409.89,
+          "type": "paragraph",
+          "page": 5,
+          "text": "This project has champions at UFV, President Dr. James Mandigo and Associate Vice- President of Research Dr. Garry Fehr and alongside primary clinical customer Fraser Health Authority, regulatory authority Public Health Agency of Canada (PHAC), and the philanthropic donor trust (Fraser Health Authority, 2026; UFV, 2025b; UFV, n.d.-a)."
+        },
+        {
+          "top": 475.16999999999996,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Uncertainties"
+        },
+        {
+          "top": 490.91999999999996,
+          "type": "paragraph",
+          "page": 5,
+          "text": "This project may have many uncertainties, coordinating with 85 municipal wastewater sites and 30 clinics has a real challenge because this can bring the technical, regulatory, privacy, and weather risks. So, this will require the formal quantitative controls so that we can minimize the effect of these uncertainties (Chan, 2022; Freedom of Information and Protection of Privacy Act [FIPPA], 1996; PHAC, 2022)."
+        },
+        {
+          "top": 569.94,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 5,
+          "text": "Triple Constraints Management"
+        },
+        {
+          "top": 585.72,
+          "type": "paragraph",
+          "page": 5,
+          "text": "The important thing in the project is to manage the triple constraints, scope, time, and cost. While, the quality and safety will be kept non-negotiable, because in healthcare, this is the most important thing to be considered. (Renso, 2026)."
+        }
+      ],
+      "page_href": "pages/project-charter.html"
+    },
+    {
+      "index": 2,
+      "title": "Pre-Initiation Tasks Checklist",
+      "slug": "pre-initiation-tasks-checklist",
+      "blocks": [
+        {
+          "top": 641.81,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 5,
+          "text": "Pre-Initiation Tasks Checklist"
+        },
+        {
+          "top": 72.40374999999997,
+          "type": "table",
+          "page": 6,
+          "rows": [
+            [
+              {
+                "text": "#",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pre-Initiation Task",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Assigned To",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Target Completion",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "FVPRL Deliverable",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "1.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Determine preliminary scope, time, and cost boundaries",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM & Dr. Fehr",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "22-Jan-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Draft Scope Envelope ($2.0B Capex, $5M/yr OpEx, Fall 2030 Opening)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "2.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Confirm Dual Project Sponsors / Champions",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "UFV Board & President",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "29-Jan-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Formal Designation of Dr. James Mandigo & Dr. Garry Fehr",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "3.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Formally appoint Lead Project Manager",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executive Champion",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5-Feb-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Signed PM Appointment Letter ($165,000 base / $202,950 loaded salary)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "4.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Complete customer discovery & early vendor RFIs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM & Procurement",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "19-Feb-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fraser Health/PHAC Letters of Support & Vendor Market ROM Quotes",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "5.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Develop Business Case & 3% Treasury Board NPV model",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM & Finance",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5-Mar-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Approved Business Case (+$2.85B Base NPV; 4.09-yr Simple Payback)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "6.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Review process expectations & split into 4 mini projects",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Dual Champions & PM",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "19-Mar-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mini-Project Governance Charter (Streams A-D) & Kill-Gate Rules",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "7.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Execute formal Project Charter",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Board, Donor & Champions",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2-Apr-27",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Signed Project Charter",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 465.16999999999996,
+          "type": "paragraph",
+          "page": 6,
+          "text": "Sources: (Renso, 2026; UFV, 2025b; UFV, n.d.-a)"
+        }
+      ],
+      "page_href": "pages/pre-initiation-tasks-checklist.html"
+    },
+    {
+      "index": 3,
+      "title": "Organizational Context and Methodology",
+      "slug": "organizational-context-and-methodology",
+      "blocks": [
+        {
+          "top": 493.51,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 6,
+          "text": "Organizational Context and Methodology"
+        },
+        {
+          "top": 519.86,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 6,
+          "text": "Three Spheres of Systems Management to FVPRL"
+        },
+        {
+          "top": 537.69,
+          "type": "paragraph",
+          "page": 6,
+          "text": "Three spheres state that every major project lives at the intersection of Business, Technology, and organization. If the project management will fail maintaining any of these then that will sink the project, so it is very important."
+        },
+        {
+          "top": 588.97,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 6,
+          "text": "Business Sphere"
+        },
+        {
+          "top": 604.72,
+          "type": "paragraph",
+          "page": 6,
+          "text": "In this, the question is that will the $2,000,000,000.00 investment in this project will generate the value so that return on investment will cover this amount."
+        },
+        {
+          "top": 642.47,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 6,
+          "text": "Organization Sphere"
+        },
+        {
+          "top": 658.22,
+          "type": "paragraph",
+          "page": 6,
+          "text": "In this, project manager will focus on the human authority, policies, unions, and culture of the organization."
+        },
+        {
+          "top": 73.79999999999995,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 7,
+          "text": "Technology Sphere"
+        },
+        {
+          "top": 89.54999999999995,
+          "type": "paragraph",
+          "page": 7,
+          "text": "This will include the implementation of the technology, this will include the sensor installation, computer services, AI models for the data analysis and development of the dashboards and real time messaging system to send the messages to the clinics."
+        },
+        {
+          "top": 141.49,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 7,
+          "text": "Four Frames of This Project"
+        },
+        {
+          "top": 157.67374999999998,
+          "type": "table",
+          "page": 7,
+          "rows": [
+            [
+              {
+                "text": "Organiza tional Frame",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Description",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Where It Applies at FVPRL",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "When It Peaks in Timeline",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Structur al Frame",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Roles, org charts, rules, policies, and reporting lines",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Setting clear WBS ownership.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning & Permitting (Apr 2027 - Mar 2028)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Human Resourc e Frame",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "People's skills, needs, training, workload, and fairness",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Hiring 185 peak staff; preventing nurse and developer burnout; placing UFV co-op testers.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing & Onboarding (Jul 2027 - Jun 2030)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Political Frame",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Competing priorities, scarce resources, coalitions, and power",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Managing urban hospitals (Abbotsford/Surrey) and rural clinics (Hope); managing ALC land rules, and NGOs.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mid-Execution & Rollout (2028 - 2030)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Symboli c Frame",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mission, shared identity, ceremonies, and institutional trust",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Elevating UFV from a commuter teaching school into a national biosecurity leader.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Continuous (Charter Signing through Fall 2030 Opening)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 515.6659999999999,
+          "type": "paragraph",
+          "page": 7,
+          "text": "Source: Four frame definitions (Renso, 2026)"
+        },
+        {
+          "top": 540.11,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 7,
+          "text": "Development Methodology of Software"
+        },
+        {
+          "top": 557.69,
+          "type": "paragraph",
+          "page": 7,
+          "text": "For the development of the AI models and dashboards for the clinics, developers will use the spiral model so that they can test and again improve these models and dashboard functionality. This development cycle will run through October 2027 and February 2029, in which, development team will complete the 4-month spiral cycles."
+        },
+        {
+          "top": 646.72,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 7,
+          "text": "Spiral Cycles Will Like This"
+        },
+        {
+          "top": 662.49,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 7,
+          "text": "1. Spiral Cycle 1 (Oct 2027 - Jan 2028): firstly, identify the data that will be used to train the AI models and requirements for the dashboard."
+        },
+        {
+          "top": 73.79999999999995,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 8,
+          "text": "2. Spiral Cycle 2 (Feb - May 2028): refining the data and analysing it and then construction of the dashboard prototypes will be started."
+        },
+        {
+          "top": 115.31999999999994,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 8,
+          "text": "3. Spiral Cycle 3 (Jun - Sep 2028): training of the AI models will be started and completed in this phase and the dashboard halfway should be done."
+        },
+        {
+          "top": 156.56999999999994,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 8,
+          "text": "4. Spiral Cycle 4 (Oct 2028 - Feb 2029): AI models will be used to predict the structure of the proteins of the viruses so that we can check the reliability of the model and then dashboard will be finalized after testing."
+        }
+      ],
+      "page_href": "pages/organizational-context-and-methodology.html"
+    },
+    {
+      "index": 4,
+      "title": "Scope Management",
+      "slug": "scope-management",
+      "blocks": [
+        {
+          "top": 212.44000000000005,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 8,
+          "text": "Scope Management"
+        },
+        {
+          "top": 230.35000000000002,
+          "type": "paragraph",
+          "page": 8,
+          "text": "First, the lab will build and runs an AI clinical forecasting platform. Second, this will implement and install multiple indicators in different buildings that will include the sensors, automated municipal wastewater surveillance sensors that will send the data to the lab for processing and detecting the alien viruses and other microorganisms (BCCDC, 2026b). The reason behind the installation of the sensors in the municipality wastewater system is that people shed the viruses into sewage water many days before they feel sick because of that virus, hence lab will get to know early that people in specific region will going sick with unknown virus (Corchis-Scott et al., 2026). Third, this project will install the biological border, and it will be made up of 35000 Wi-Fi connected indoor air pathogens sensors. When a sensor will detect elevated airborne pathogen in the air then this will send the message to the lab and then lab will take the proactive actions (ASHRAE, 2023)."
+        },
+        {
+          "top": 440.34,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 8,
+          "text": "Process Groups and Deliverables"
+        },
+        {
+          "top": 456.52375,
+          "type": "table",
+          "page": 8,
+          "rows": [
+            [
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Process Group",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Phases",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Timeline",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "WBS Packages & Budget Allocation",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Deliverables",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "1.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Initiating",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Concept Phase",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Jan 2027 - Apr 2027 (Months 0.0 - 3.0)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "W1.1, W1.2, W1.3 - $12.0M (0.6%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Business Case; Formal Project Charter; Stakeholder Register",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "2.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Development Phase",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Apr 2027 - Mar 2028 (Months 3.0 - 13.6)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "W2.1- W2.6 - $262.0M (13.1%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Integrated Plan; 100% WBS & Requirements; Approved FIPPA",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "3.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Implementation Phase",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Oct 2027 - Feb 2030 (Months 9.0 - 37.3)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "W3.1 - W3.8 - $1,509.0M (75.5%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "AI Data Center; Spiral AI Software (Cycles 1-4); 35,000 Air Sensors, 85 Wastewater Nodes; 30 Clinics Upgraded;",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "4.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Spans All Phases (Peak Certification 2030)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Jul 2027 - Sep 2030 (Months 5.5 - 44.0)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "W4.1 - W4.3 - $73.0M (3.7%) + $140.0M Reserves (7.0%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Weekly Status & Progress Reports",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "5.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Close-Out Phase",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Sep 2030 - Dec 2030 (Months 44.0 - 47.6)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "W5.1 - W5.3 - $4.0M (0.2%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fall 2030 Opening Ceremony (Sep 3, 2030); Handover to Dr. Fehr & $5M/yr OpEx Budget; Lessons",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 350.81,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 9,
+          "text": "Work Breakdown Structure"
+        },
+        {
+          "top": 368.64,
+          "type": "paragraph",
+          "page": 9,
+          "text": "WBS Work Packages, Ownership & Budget"
+        },
+        {
+          "top": 390.995,
+          "type": "table",
+          "page": 9,
+          "rows": [
+            [
+              {
+                "text": "WBS ID",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Work Package",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Process Group",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Owner",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Budget ($M)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pre-Initiation & Business Case",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Initiating",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$4.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Project Charter & Authorization",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Initiating",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exec. Champion (Mandigo)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stakeholder Register & DRIPA",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Initiating",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Indigenous Liaison",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Master PMP, WBS & Requirements",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$12.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Land Search & Site Acquisition",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Real Estate Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$98.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Procurement & BC Bid RFPs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Procurement Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$14.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Design & permitting",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Chief Architect",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$104.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "FIPPA & Clinic Data MOUs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Privacy & Legal",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$8.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "HR & Office Setup",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "HR & Talent Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$25.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Core Lab & AI Centre",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Construction Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$496.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Hubs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Construction Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$163.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Environmental, Solar & Riparian (if needed)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Env. Compliance Lead",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$15.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Spiral Software Cycles 1- 4 (AI)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Chief AI Architect",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$105.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL3 Instruments & GPU Cluster",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lab Ops & IT Lead",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$210.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Air Sensors (35k) & Wastewater",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Surveillance Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$265.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.7",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30 Clinic Upgrades & Pharma R&D",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinical/Pharma Lead",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$195.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 3 Staffing & Outreach",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "HR & Comms Directors",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$59.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "EVM Controls, QA & Risk Tracking",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "PMO Controls & QA",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$26.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Multi-Gate PHAC, ISO & Pen-Test",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Quality/Biosafety Off.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$42.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Outbreak Drills & Project Buffer",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinical Ops Lead",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fall 2030 Launch & UFV Handover",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Op. Champion (Fehr)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closeout, Lien Release & Audits",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Finance/Proc. Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lessons Learned & Closure",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lead PM",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$0.5",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "TOTAL",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "23 Work Packages ($1,860M BAC + $140M Reserves)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,860.0",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 256.326,
+          "type": "paragraph",
+          "page": 11,
+          "text": "Sources: Process Groups, WBS & Fall 2030 launch (Renso); Champions Mandigo &"
+        },
+        {
+          "top": 270.096,
+          "type": "paragraph",
+          "page": 11,
+          "text": "Fehr (UFV, 2025b, n.d.-a); DRIPA (Hudson, 2020); BC Bid RFPs (Province of British"
+        },
+        {
+          "top": 283.846,
+          "type": "paragraph",
+          "page": 11,
+          "text": "Columbia, 2026b); CL2/CL3 & PHAC standards (PHAC, 2022, 2025); FIPPA (1996);"
+        },
+        {
+          "top": 297.846,
+          "type": "paragraph",
+          "page": 11,
+          "text": "ISO standards (CertBetter, 2026)."
+        },
+        {
+          "top": 321.596,
+          "type": "paragraph",
+          "page": 11,
+          "text": "Note: Work package budgets are just estimated amounts randomly."
+        }
+      ],
+      "page_href": "pages/scope-management.html"
+    },
+    {
+      "index": 5,
+      "title": "Time and Schedule Management",
+      "slug": "time-and-schedule-management",
+      "blocks": [
+        {
+          "top": 349.98,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 11,
+          "text": "Time and Schedule Management"
+        },
+        {
+          "top": 376.31,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 11,
+          "text": "Gantt Chart"
+        },
+        {
+          "top": 393.89,
+          "type": "paragraph",
+          "page": 11,
+          "text": "Project Timeline: January 2027 - December 2030 and according to PERT Expected Critical Path Duration: 47.57 Months"
+        },
+        {
+          "top": 72.0,
+          "type": "visual",
+          "page": 12,
+          "visual_id": "VIS-001",
+          "kind": "embedded_image",
+          "src": "assets/images/fig-001.png",
+          "source_name": "Image112.png",
+          "caption_verbatim": "Gantt Chart Showing the Timeline of The Project, Source: From WBS Table Above",
+          "vision_analysis_status": "PENDING_NEON_VISION"
+        },
+        {
+          "type": "paragraph",
+          "page": 12,
+          "text": "Gantt Chart Showing the Timeline of The Project, Source: From WBS Table Above",
+          "is_caption": true
+        },
+        {
+          "top": 627.39,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 12,
+          "text": "Durations Of Each Work Package According To PERT"
+        },
+        {
+          "top": 643.5762500000001,
+          "type": "table",
+          "page": 12,
+          "rows": [
+            [
+              {
+                "text": "WBS ID",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Work Package",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Optimistic",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Most Likely",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pessimistic",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Expected Time",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pre-Initiation & Business Case",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Project Charter & Authorization",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.20",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stakeholder Register & DRIPA",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.20",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Master PMP, WBS & Requirements",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Land Search & Site Acquisition",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Procurement & BC Bid RFPs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL2/CL3 Design & Permitting",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "6.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "FIPPA PIA & Clinic Data MOUs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1-2 HR & Office Setup",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Core CL2/CL3 Lab & AI Centre",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "17.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "19.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "22.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "19.17",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Satellite Abbotsford & CEP Hubs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "18.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Environmental, Solar & Riparian",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Spiral Software Cycles 1-4 (AI)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "18.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL3 Instruments & GPU Cluster",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.58",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Air Sensors (35k) & Wastewater",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "18.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "21.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "18.17",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.7",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30 Clinic Upgrades & Pharma R&D",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "11.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.17",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 3 Staffing & Outreach",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "6.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "EVM Controls, QA & Risk Tracking",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "36.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "38.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "40.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "38.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Multi-Gate PHAC, ISO & Pen-Test",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.08",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Outbreak Drills & Project Buffer",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.58",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fall 2030 Launch & UFV Handover",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.20",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closeout, Lien Release & Audits",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.05",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lessons Learned & Closure",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.40",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.53",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 402.366,
+          "type": "paragraph",
+          "page": 14,
+          "text": "Sources: PERT formula = (Optimistic + 4 × Most Likely + Pessimistic) / 6 (Renso, 2026)."
+        },
+        {
+          "top": 426.14599999999996,
+          "type": "paragraph",
+          "page": 14,
+          "text": "Note: Individual work package durations are estimates."
+        },
+        {
+          "top": 450.34,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 14,
+          "text": "CPM Schedule & Critical Path (Months)"
+        },
+        {
+          "top": 466.775,
+          "type": "table",
+          "page": 14,
+          "rows": [
+            [
+              {
+                "text": "WBS ID",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Work Package",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Early Start",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Early Finish",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Late Start",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Late Finish",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Total Float",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Critical?",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pre-Initiation & Business Case",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Project Charter & Authorization",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W1.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stakeholder Register & DRIPA",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "2.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Master PMP, WBS & Requirements",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Land Search & Site Acquisition",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.42",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.42",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Procurement & BC Bid RFPs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL2/CL3 Design & Permitting",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "FIPPA PIA & Clinic Data MOUs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W2.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1-2 HR & Office Setup",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "6.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Core CL2/CL3 Lab & AI Centre",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "32.75",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "32.75",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Satellite Abbotsford & CEP Hubs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "29.66",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "18.25",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "34.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.67",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Environmental, Solar & Riparian",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.58",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "27.66",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "29.91",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "16.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Spiral Software Cycles 1-4 (AI)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "25.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "28.16",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL3 Instruments & GPU Cluster",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "32.75",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "32.75",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Air Sensors (35k) & Wastewater",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "27.17",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "19.16",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "10.16",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.7",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30 Clinic Upgrades & Pharma R&D",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "25.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "34.25",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "28.16",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W3.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 3 Staffing & Outreach",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "29.66",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "36.74",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "34.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "41.41",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.67",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "EVM Controls, QA & Risk Tracking",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.54",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "No",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Multi-Gate PHAC, ISO & Pen-Test",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "41.41",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "37.33",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "41.41",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W4.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Outbreak Drills & Project Buffer",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "41.41",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "41.41",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fall 2030 Launch & UFV Handover",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "44.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "43.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "44.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Closeout, Lien Release & Audits",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "44.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "44.99",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "W5.3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lessons Learned & Closure",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.57",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "47.57",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "YES",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 197.32600000000002,
+          "type": "paragraph",
+          "page": 16,
+          "text": "Sources: CPM forward/backward pass, Total Float, and Critical Path method, fall 2030"
+        },
+        {
+          "top": 211.07600000000002,
+          "type": "paragraph",
+          "page": 16,
+          "text": "opening milestone (Renso, 2026)"
+        },
+        {
+          "top": 234.82600000000002,
+          "type": "paragraph",
+          "page": 16,
+          "text": "Note: Start and finish months and float values are estimated randomly."
+        }
+      ],
+      "page_href": "pages/time-and-schedule-management.html"
+    },
+    {
+      "index": 6,
+      "title": "Cost Management",
+      "slug": "cost-management",
+      "blocks": [
+        {
+          "top": 263.21000000000004,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 16,
+          "text": "Cost Management"
+        },
+        {
+          "top": 289.54,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 16,
+          "text": "Budget Reconciliation"
+        },
+        {
+          "top": 307.37,
+          "type": "paragraph",
+          "page": 16,
+          "text": "$2.0B capital expenditure Gift + $5M/Yr (10-Yr $50M) operating expenditure."
+        },
+        {
+          "top": 331.12,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 16,
+          "text": "Capital Expenditure Allocation"
+        },
+        {
+          "top": 345.4725,
+          "type": "table",
+          "page": 16,
+          "rows": [
+            [
+              {
+                "text": "Account Code",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Capital Budget Category",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Process Group",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "% of $2.0B",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Capital Amount (CAD)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-01",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Land & Site Prep (3 Non-ALR Sites)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Initiating / Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.93%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$98,500,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-02",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Architecture, Engineering & Permits",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.20%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$104,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-03",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Facilities Construction (CL2/CL3, AI)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "33.00%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$660,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Lab Instruments, AI Compute & Software",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "15.75%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$315,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-05",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Air Sensors & Wastewater Network",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13.25%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$265,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-06",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinical Surge & Pharma R&D Consortia",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.75%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$195,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-07",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Team HR, Salaries (incl. PM) (4 Yrs)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "All Phases",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "5.62%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$112,485,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Quality Mgmt., Testing & ISO/CL3 Cert.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.40%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$68,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-09",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Office Hardware, Software & Supplies",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing / Planning",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.25%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,015,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-10",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stakeholder, Training & Launch Mktg.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing / Closing",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1.10%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$22,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-11",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Environmental & Carbon Mitigation",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Executing / M&C",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "0.75%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$15,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "CAP-12",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Contingency & Management Reserves",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Monitoring & controlling",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.00%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$140,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "MEMO-PM",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "In CAP-07: Lead PM ($202,950/yr × 4)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$811,800.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "MEMO- CLIP1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "In CAP-09: #1 Paper Clips (600 × $6.99)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$4,194.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "MEMO- CLIP4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "In CAP-09: #4 Jumbo Clips (120 × $16.49)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,978.80",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "MEMO- PAPER",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "In CAP-09: Copy Paper (1,400 + 400 FSC)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$160,982.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "SUBTOTAL",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "WBS Delivery Baseline (CAP- 01-CAP-11)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "93.00%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,860,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "TOTAL CAPEX",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Total Capital Gift (CAP-01- CAP-12)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "100.00%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2,000,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 73.79999999999995,
+          "type": "heading",
+          "heading_level": 3,
+          "page": 18,
+          "text": "Operational Expenditure"
+        },
+        {
+          "top": 88.15374999999997,
+          "type": "table",
+          "page": 18,
+          "rows": [
+            [
+              {
+                "text": "OpEx Code",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Operating Category (2031-2040)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Annual (CAD)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "10-Yr Total (CAD)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "% of OpEx",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-01",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Core Scientific & Biosafety Staff (18 FTEs)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2,450,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$24,500,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "49.0%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-02",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL3 HVAC, Recertification & Utilities",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$880,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$8,800,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "17.6%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-03",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "AI Cluster Maintenance & Cybersecurity",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$620,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$6,200,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12.4%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Sensor Calibration, Reagents & Supplies",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$540,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,400,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "10.8%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-05",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "ISO 9001/15189/27001 Audits & QA",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$185,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,850,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.7%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-06",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "National Outreach, Mktg. & Drills",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$175,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,750,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.5%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "OPX-07",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Admin Ops, Office Supplies & Governance",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$150,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$1,500,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3.0%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "TOTAL OPEX",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Total 10-Yr OpEx ($5.0M/yr × 10 Yrs)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$50,000,000.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "100.0%",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 456.39599999999996,
+          "type": "paragraph",
+          "page": 18,
+          "text": "Sources: $2.0B capital gift ceiling, Process Groups & reserves, WBS baseline (Renso,"
+        },
+        {
+          "top": 470.14599999999996,
+          "type": "paragraph",
+          "page": 18,
+          "text": "2026); CL2/CL3 containment standards (PHAC, 2022, 2025)."
+        },
+        {
+          "top": 493.89599999999996,
+          "type": "paragraph",
+          "page": 18,
+          "text": "Note: I estimated the amounts that are written in the above table."
+        }
+      ],
+      "page_href": "pages/cost-management.html"
+    },
+    {
+      "index": 7,
+      "title": "Stakeholder Management",
+      "slug": "stakeholder-management",
+      "blocks": [
+        {
+          "top": 522.28,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 18,
+          "text": "Stakeholder Management"
+        },
+        {
+          "top": 538.795,
+          "type": "table",
+          "page": 18,
+          "rows": [
+            [
+              {
+                "text": "Ran k",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stakeholder Name",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Type",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Powe r",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Intere st",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Current Tier",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Desired Tier",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Role & Strategy",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Dr. James Mandigo (UFV President)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Interna l",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Leading",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exec. Sponsor; Board & space approvals",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Dr. Garry Fehr (UFV AVP Research)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Interna l",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.9",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Leading",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Leading",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Ops Champion; research & handover",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Public Health Agency of Canada (PHAC) & Health Canada",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Leading",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Regulator; CL3 licensing & CBRF",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Fraser Health Authority & BCCDC",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Leading",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinical partner; data & surge pilots",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stó:lō Nations & Indigenous Councils",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Neutral",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Rightsholders ; DRIPA land & health equity",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Philanthropic Endowment Donor Trust",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.7",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Funder; KP1- KP5 tranches & ROI audits",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "7",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "City of Abbotsford, Chilliwack & FVRD",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.6",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Municipal permits, zoning & sewer access",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "UFV Faculty, Staff, Unions & Students",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Interna l",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "9.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Neutral",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Campus community & co-op testers",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "9",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pharmaceuti cal & Biotech Partners",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "7.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.2",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Neutral",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Supporti ve",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "R&D & licensing; vaccine/antivi ral ISR",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "10",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Environment al & Privacy Watchdogs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Extern al",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "6.8",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "8.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Resistant",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Neutral",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "External oversight; CL3, ALR & FIPPA",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 655.196,
+          "type": "paragraph",
+          "page": 19,
+          "text": "Sources: Internal/External type (Renso); Mandigo & Fehr (UFV, 2025b, n.d.- a); Stó:lō &"
+        },
+        {
+          "top": 668.966,
+          "type": "paragraph",
+          "page": 19,
+          "text": "DRIPA (Hudson, 2020; UFV Peace & Reconciliation Centre, n.d.); UFV community"
+        },
+        {
+          "top": 682.721,
+          "type": "paragraph",
+          "page": 19,
+          "text": "(UFV, 2025)."
+        },
+        {
+          "top": 706.721,
+          "type": "paragraph",
+          "page": 19,
+          "text": "Note: Power and Interest scores are author-assigned ratings."
+        },
+        {
+          "top": 74.22000000000003,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 20,
+          "text": "Project Champion"
+        },
+        {
+          "top": 91.79999999999995,
+          "type": "paragraph",
+          "page": 20,
+          "text": "There will be two champions for this project."
+        },
+        {
+          "top": 115.81999999999994,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 20,
+          "text": "1. Executive Project Champion & Sponsor - Dr. James Mandigo (UFV President and Vice- Chancellor): he was already championed UFV’s One Health initiative for six years (UFV, 2025). So, this is the reason that he is selected as the champion."
+        },
+        {
+          "top": 169.09000000000003,
+          "type": "visual",
+          "page": 20,
+          "visual_id": "VIS-002",
+          "kind": "embedded_image",
+          "src": "assets/images/fig-002.jpg",
+          "source_name": "Image131.jpg",
+          "caption_verbatim": "Dr. James Mandigo (UFV, 2025).",
+          "vision_analysis_status": "PENDING_NEON_VISION"
+        },
+        {
+          "type": "paragraph",
+          "page": 20,
+          "text": "Dr. James Mandigo (UFV, 2025).",
+          "is_caption": true
+        },
+        {
+          "top": 318.62,
+          "type": "list_item",
+          "list_info": {
+            "format": "decimal",
+            "level": 0
+          },
+          "page": 20,
+          "text": "2. Operational Research Champion - Dr. Garry Fehr (UFV Associate Vice- President, Research and Graduate Studies): he already leads UFV’s research centres, research institutes, and ethical research compliance from the Abbotsford campus (UFV, n.d.-a). So, he will be fit as the operational research champion."
+        },
+        {
+          "top": 395.68,
+          "type": "visual",
+          "page": 20,
+          "visual_id": "VIS-003",
+          "kind": "embedded_image",
+          "src": "assets/images/fig-003.jpg",
+          "source_name": "Image132.jpg",
+          "caption_verbatim": "Dr. Garry Fehr (University of the Fraser Valley, n.d.-b)",
+          "vision_analysis_status": "PENDING_NEON_VISION"
+        },
+        {
+          "type": "paragraph",
+          "page": 20,
+          "text": "Dr. Garry Fehr (University of the Fraser Valley, n.d.-b)",
+          "is_caption": true
+        }
+      ],
+      "page_href": "pages/stakeholder-management.html"
+    },
+    {
+      "index": 8,
+      "title": "Quality Management",
+      "slug": "quality-management",
+      "blocks": [
+        {
+          "top": 565.03,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 20,
+          "text": "Quality Management"
+        },
+        {
+          "top": 582.97,
+          "type": "paragraph",
+          "page": 20,
+          "text": "This is project is connected to the healthcare and small quality problem endangered someone’s life, so it is very important to maintain quality and high standards. Meanwhile, these problems can also destroy trust. This is the reason that the quality in Fraser Valley Preparedness Research Lab (FVPRL) will never be the second choice."
+        },
+        {
+          "top": 648.39,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 20,
+          "text": "Project Quality Management Plan"
+        },
+        {
+          "top": 666.25,
+          "type": "paragraph",
+          "page": 20,
+          "text": "Firstly, the plan will be build, this will include what things will be monitored for example, code of the softwares, data that is being used to train the AI, quality and reliability of the sensors and nodes that will be installed in the residential buildings and sewage system (Renso, 2026)."
+        },
+        {
+          "top": 74.22000000000003,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Perform Quality Assurance"
+        },
+        {
+          "top": 91.79999999999995,
+          "type": "paragraph",
+          "page": 21,
+          "text": "All processes in this project will be audited, coding will be reviewed, and testing will be done at end of every work done. This will limit the issues in the sensors, and the whole system."
+        },
+        {
+          "top": 143.74,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Perform Quality Control"
+        },
+        {
+          "top": 161.31999999999994,
+          "type": "paragraph",
+          "page": 21,
+          "text": "The deliverables will be tested individually by the quality control technicians. This will confirm that each deliverable has passed the quality checklists"
+        },
+        {
+          "top": 199.5200000000001,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Documents"
+        },
+        {
+          "top": 217.10000000000002,
+          "type": "paragraph",
+          "page": 21,
+          "text": "Checklists, Standard of procedures, and other documents will be updated regularly and then a lesson learned report will be made and maintained for future quality assurance technicians (Renso, 2026)."
+        }
+      ],
+      "page_href": "pages/quality-management.html"
+    },
+    {
+      "index": 9,
+      "title": "Human Resource Management",
+      "slug": "human-resource-management",
+      "blocks": [
+        {
+          "top": 272.96000000000004,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 21,
+          "text": "Human Resource Management"
+        },
+        {
+          "top": 299.29,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Plan Human Resource Management"
+        },
+        {
+          "top": 317.12,
+          "type": "paragraph",
+          "page": 21,
+          "text": "All 12 functional roles will be defined, salaries will be decided, responsibilities each will be assigned by the head of the HR department."
+        },
+        {
+          "top": 355.06,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Project Team Recruitment"
+        },
+        {
+          "top": 372.89,
+          "type": "paragraph",
+          "page": 21,
+          "text": "185 employees will be hired approximately, this will include the software developers, AI trainers, Data Analysts, Administrators, Accountants, Accounts Payable, IT infrastructure managers, Quality manager, Quality assurance coordinator, Quality assurance technicians, quality Control technicians, biologist for understanding the virus structures, and many other roles will be decided later on. In detail, is mentioned in the table below."
+        },
+        {
+          "top": 466.09,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "Team Development"
+        },
+        {
+          "top": 483.66999999999996,
+          "type": "paragraph",
+          "page": 21,
+          "text": "Teams will be made in 3-7 group of team members when the people will be recruited and then department heads will make the teams respective to their departments (Renso, 2026)."
+        },
+        {
+          "top": 535.61,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 21,
+          "text": "4 Year Project Team Recruitment Rough Plan"
+        },
+        {
+          "top": 551.79625,
+          "type": "table",
+          "page": 21,
+          "rows": [
+            [
+              {
+                "text": "Role Group",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Hiring Wave",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pea k FTE s",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4-Yr FTE- Yrs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Base Salary",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Loaded Rate (+23%)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4-Yr Extended Total (CAD)",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Lead Project Manager",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1 (Jan 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$165,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$202,95 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$811,800. 00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Deputy Program & Directors",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1 (Jan 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "11.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$152,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$186,96 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2,150,04 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Chief Biocontainment Architect",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1 (Feb 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "42",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$135,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$166,05 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$6,974,10 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Construction & Commissioning Managers",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1 (Mar 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "10",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "32",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$145,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$178,35 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,707,20 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Lead Virologists, Epidemiologists & One Health",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 2 (Jul 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "22",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "68",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$128,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$157,44 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$10,705,9 20.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "AI/ML Protein- Modeling & Data Scientists",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 2 (Jul 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "20",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "64",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$142,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$174,66 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$11,178,2 40.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Software Engineers, DevOps & Cybersecurity",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 2 (Aug 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "92",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$126,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$154,98 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$14,258,1 60.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Biosafety Officers (BSOs), QA/QC & Six Sigma",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 2 (Sep 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "14",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "44",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$118,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$145,14 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$6,386,16 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "IoT Bioaerosol & Wastewater Field Technicians",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 2 (Oct 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "24",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "62",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$78,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$95,940",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,948,28 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Procurement, Contracts, Finance & Legal/Privacy",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1 (Jan 2027)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "12",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "38",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$108,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$132,84 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$5,047,92 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "HR, Indigenous Liaison, Comms & Clinical Trainers",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1–3",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "13",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "35",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$102,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$125,46 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$4,391,10 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Admin Assistants & UFV Co-op Student Testers",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Wave 1–3 (Flex)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "22",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "36",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$58,000",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$71,340",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$2,568,24 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Subtotal - Base Loaded Project Payroll",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "185",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "528.5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$76,127,1 60.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Temp Surge Specialists, Relocation & Recruitment",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Peak Install / Comm.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Flex",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Temp Pools s",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Specialized ensors surge & retention",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$31,857,8 40.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "Motivation, Recognition Gifts & Certifications",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Continu",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "All Staf f",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "4.0 $ Years y",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "1,125,000 / r",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$4,500,00 0.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "ous (4",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Yrs)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "TOTAL CAP-07 HUMAN RESOURCES BUDGET",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exact Reconc iled",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "185 Pea k",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "528.5 - + FTE- Yrs",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "-",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$112,485, 000.00",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 257.59000000000003,
+          "type": "paragraph",
+          "page": 23,
+          "text": "FTE – Full Time Equivalent, Source: (Job Bank Canada, 2026)"
+        },
+        {
+          "top": 281.346,
+          "type": "paragraph",
+          "page": 23,
+          "text": "Note: these values are just estimated randomly, means some of the data are not exact"
+        },
+        {
+          "top": 295.346,
+          "type": "paragraph",
+          "page": 23,
+          "text": "in the industry, salaries may differ by industry and regions."
+        }
+      ],
+      "page_href": "pages/human-resource-management.html"
+    },
+    {
+      "index": 10,
+      "title": "Risk Management",
+      "slug": "risk-management",
+      "blocks": [
+        {
+          "top": 323.46000000000004,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 23,
+          "text": "Risk Management"
+        },
+        {
+          "top": 339.9725,
+          "type": "table",
+          "page": 23,
+          "rows": [
+            [
+              {
+                "text": "Risk ID",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Risk Event",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Prob .",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Impac t ($M)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "EMV ($M)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Strateg y",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Owner",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigation Plan",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R01",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "CL3 Commissioni ng / PHAC Delay",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$85.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$25.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Biosafety Officer",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Early PHAC reviews; 3- mo buffer",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R02",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinic Data Agreement Delays (FIPPA)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "40%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$42.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$16.80",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Avoid / Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Privacy & Legal",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Early PIA; start with synthetic data",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R03",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Construction & Lab Cost Escalation",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "35%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$60.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$21.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Transfe r / Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Procureme nt Dir.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "GMP/Fixed contracts; $90M reserve",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R04",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Shortage of AI, Software & CL3 Talent",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "45%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$32.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$14.40",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigate / Share",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "HR Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Remote hiring; UFV co-op pipeline",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R05",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Privacy Breach or Telemetry Attack",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "15%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$95.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$14.25",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Avoid / Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Chief AI Architect",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "ISO 27001 zero-trust; zero-PII; pen-test",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R06",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "False Outbreak Alert or Missed Spike",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "25%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$48.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$12.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Clinical Ops Lead",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Ensemble models; clinician sign-off",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R07",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Flooding or Land-Use / ALR Opposition",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "20%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$55.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$11.00",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Avoid",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Land Director",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Avoid ALR/Suma s; elevated upland sites",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R08",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Public / Environmenta l NGO Pushback",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "35%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$24.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$8.40",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Indigenous Liaison",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Stó:lō co- governanc e; Zero Carbon cert.",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R09",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Rural Clinic Coverage Dropout",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "30%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$22.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$6.60",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Surveillanc e Dir.",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Modular MVP; mobile vans; rural priority",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "R10",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Post-2030 OpEx Funding Gap",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "25%",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$38.0 0",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$9.50",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exploit / Mitigate",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Exec. Champion",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Pre-sell SaaS; pharma & CFI/CIHR grants",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ],
+            [
+              {
+                "text": "TOTA L",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "Total Top 10 EMV (Covered by $140M Reserves)",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "$139.4 5",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              },
+              {
+                "text": "",
+                "colspan": 1,
+                "vmerge": null
+              }
+            ]
+          ]
+        },
+        {
+          "top": 537.6659999999999,
+          "type": "paragraph",
+          "page": 24,
+          "text": "Sources: Top 10 Risk & EMV method (Renso, 2026); (PHAC, 2022, 2025); FIPPA"
+        },
+        {
+          "top": 551.4159999999999,
+          "type": "paragraph",
+          "page": 24,
+          "text": "(FIPPA, 1996); ISO 27001 (CertBetter, 2026); Sumas flooding & ALR (ALC, 2026;"
+        },
+        {
+          "top": 565.1659999999999,
+          "type": "paragraph",
+          "page": 24,
+          "text": "Chan, 2022); Stó:lō (Hudson, 2020; UFV Peace & Reconciliation Centre, n.d.)."
+        },
+        {
+          "top": 588.946,
+          "type": "paragraph",
+          "page": 24,
+          "text": "Note: Probabilities, dollar amounts, and EMV figures are just estimating randomly."
+        }
+      ],
+      "page_href": "pages/risk-management.html"
+    },
+    {
+      "index": 11,
+      "title": "SWOT Analysis",
+      "slug": "swot-analysis",
+      "blocks": [
+        {
+          "top": 617.31,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 24,
+          "text": "SWOT Analysis"
+        },
+        {
+          "top": 643.64,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 24,
+          "text": "Strengths (integral and helpful)"
+        },
+        {
+          "top": 661.25,
+          "type": "paragraph",
+          "page": 24,
+          "text": "2 billion capital and 5 million every year is the immense amount and, it is needed to build this much big project, and it is the strength of this project because usually less funding prevents the projects’ success."
+        },
+        {
+          "top": 74.22000000000003,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Weaknesses (internal and harmful)"
+        },
+        {
+          "top": 91.79999999999995,
+          "type": "paragraph",
+          "page": 25,
+          "text": "In the Fraser valley region, there is shortage of AI trainers, and it will be difficult to find good ones for this project, and it will be the bottleneck in the AI training."
+        },
+        {
+          "top": 129.99,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Opportunities (external and helpful)"
+        },
+        {
+          "top": 147.56999999999994,
+          "type": "paragraph",
+          "page": 25,
+          "text": "Many pharmaceutical companies need the data of the protein structures and AI models that can understand the protein structure, so later once everything will be developed then this lab can sell these services to pharmaceutical companies."
+        },
+        {
+          "top": 199.5200000000001,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Threats (external and harmful)"
+        },
+        {
+          "top": 217.10000000000002,
+          "type": "paragraph",
+          "page": 25,
+          "text": "Partners clinics can dropout later and if large number of clinics will drop out then this project will not be considered a successful project."
+        }
+      ],
+      "page_href": "pages/swot-analysis.html"
+    },
+    {
+      "index": 12,
+      "title": "Communication Management Plan",
+      "slug": "communication-management-plan",
+      "blocks": [
+        {
+          "top": 259.19000000000005,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 25,
+          "text": "Communication Management Plan"
+        },
+        {
+          "top": 285.54,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Interactive Communication (Two-Way Real Time)"
+        },
+        {
+          "top": 303.37,
+          "type": "paragraph",
+          "page": 25,
+          "text": "This will be used for 15-minute Daily Scrums, weekly steering calls, and clinic nurs es’ feedback (Renso, 2026)."
+        },
+        {
+          "top": 341.29,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Push Communication (Sent Directly to Specific Recipients)"
+        },
+        {
+          "top": 358.89,
+          "type": "paragraph",
+          "page": 25,
+          "text": "It will be used for weekly Status and Progress reports, monthly executive briefs, and kill point approvals."
+        },
+        {
+          "top": 397.06,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Pull Communication"
+        },
+        {
+          "top": 414.64,
+          "type": "paragraph",
+          "page": 25,
+          "text": "This will be used for major headline updates to upload on websites."
+        },
+        {
+          "top": 438.84,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Scrum Meetings"
+        },
+        {
+          "top": 456.66999999999996,
+          "type": "paragraph",
+          "page": 25,
+          "text": "These are short meetings held daily by the managers so that they can get the recent updates on the work done by an individual. This also help to keep the work on schedule (Renso, 2026)."
+        },
+        {
+          "top": 508.36,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Status Report"
+        },
+        {
+          "top": 526.19,
+          "type": "paragraph",
+          "page": 25,
+          "text": "This tells the executives where the project is stands at this exact point"
+        },
+        {
+          "top": 550.36,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Progress Report"
+        },
+        {
+          "top": 567.94,
+          "type": "paragraph",
+          "page": 25,
+          "text": "This includes the details that what the team finished till yet. So, both progress and status reports will be sent to executives weekly on Monday."
+        },
+        {
+          "top": 616.14,
+          "type": "heading",
+          "heading_level": 2,
+          "page": 25,
+          "text": "Handling conflicts"
+        },
+        {
+          "top": 633.72,
+          "type": "paragraph",
+          "page": 25,
+          "text": "Over the four-year period, conflicts between employees are guaranteed, to manage the conflicts firstly the clear objectives for each role will be set, good practice policies will be made that everyone follows. In this, managers will be advice to think and find solution that will be win-win situation for both departments and if conflict still not solve then it will be better to escalate the problem and executives will take the decision to end the conflict."
+        }
+      ],
+      "page_href": "pages/communication-management-plan.html"
+    },
+    {
+      "index": 13,
+      "title": "Closing",
+      "slug": "closing",
+      "blocks": [
+        {
+          "top": 74.38999999999999,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 26,
+          "text": "Closing"
+        },
+        {
+          "top": 92.29999999999995,
+          "type": "paragraph",
+          "page": 26,
+          "text": "In September 2030, this project will be completed and then formally it will be closed with all necessary documents and then it will be handover to the UFV for maintaining the labs and IT infrastructure. In December 2030, final audit will be conducted."
+        }
+      ],
+      "page_href": "pages/closing.html"
+    },
+    {
+      "index": 14,
+      "title": "References",
+      "slug": "references",
+      "blocks": [
+        {
+          "top": 73.79999999999995,
+          "type": "heading",
+          "heading_level": 1,
+          "page": 27,
+          "text": "References"
+        },
+        {
+          "top": 97.54999999999995,
+          "type": "paragraph",
+          "page": 27,
+          "text": "ASHRAE. (2023). ASHRAE Standard 241-2023: Control of infectious aerosols. American Society of Heating, Refrigerating and Air-Conditioning Engineers. https://buildingscience.com/sites/default/files/2023- 08/ASHRAE%27s%20New%20Standard%20241%20Control%20of%20Infectiou s%20Aerosols.pdf"
+        },
+        {
+          "top": 176.56999999999994,
+          "type": "paragraph",
+          "page": 27,
+          "text": "BC Centre for Disease Control. (2026a). Respiratory virus activity in BC: Weekly summary. Provincial Health Services Authority. https://www.bccdc.ca/health- professionals/data-reports/respiratory-virus-data"
+        },
+        {
+          "top": 228.10000000000002,
+          "type": "paragraph",
+          "page": 27,
+          "text": "BC Centre for Disease Control. (2026b). Wastewater surveillance program. Provincial Health Services Authority. https://www.bccdc.ca/our- services/programs/wastewater-surveillance"
+        },
+        {
+          "top": 279.37,
+          "type": "paragraph",
+          "page": 27,
+          "text": "CertBetter. (2026, June 30). What ISO certification do clinical trials organisations need? https://certbetter.com/blog/what-iso-certification-do-clinical-trials-organisations- need"
+        },
+        {
+          "top": 330.87,
+          "type": "paragraph",
+          "page": 27,
+          "text": "Chan, K. (2022, April 11). Abbotsford's flood prevention upgrades for Sumas Prairie could cost up to $2.8 billion. Daily Hive Urbanized. https://dailyhive.com/vancouver/abbotsford-flood-prevention-sumas-prairie-lake- options"
+        },
+        {
+          "top": 396.14,
+          "type": "paragraph",
+          "page": 27,
+          "text": "City of Abbotsford. (2026, August 25). Council disappointed in Agricultural Land Commission decision, considering options. https://www.abbotsford.ca/city- hall/news-media/council-disappointed-alc-decision-considering-options"
+        },
+        {
+          "top": 447.41999999999996,
+          "type": "paragraph",
+          "page": 27,
+          "text": "Corchis-Scott, R., Mercier, É., & colleagues. (2026). Wastewater surveillance to track a generational scale outbreak of measles in Ontario, Canada, February – November, 2025. ResearchGate Preprint. https://www.researchgate.net/publication/399747298_Wastewater_surveillance_t o_track_a_generational_scale_outbreak_of_measles_in_Ontario_Canada_Febru ary_-_November_2025"
+        },
+        {
+          "top": 540.19,
+          "type": "paragraph",
+          "page": 27,
+          "text": "Fraser Health Authority. (2026). About Fraser Health and acute care sites. https://www.fraserhealth.ca/about-us"
+        },
+        {
+          "top": 577.95,
+          "type": "paragraph",
+          "page": 27,
+          "text": "Fraser Valley Regional District. (2025, September). 2025 regional commercial real estate market overview. https://www.fvrd.ca/assets/Government/Documents/Document~Library/2025%20 Regional%20Commercial%20Real%20Estate%20Market%20Overview.pdf"
+        },
+        {
+          "top": 643.22,
+          "type": "paragraph",
+          "page": 27,
+          "text": "Freedom of Information and Protection of Privacy Act, R.S.B.C. 1996, c. 165. (1996). BC Laws. https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96165_03"
+        },
+        {
+          "top": 73.79999999999995,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Hudson, M. (2020, June 16). New tools for reconciliation: Legislation to implement the UN Declaration on the Rights of Indigenous Peoples. Institute for Research on Public Policy. https://irpp.org/research-studies/new-tools-for-reconciliation- legislation-to-implement-the-un-declaration-on-the-rights-of-indigenous-peoples/"
+        },
+        {
+          "top": 139.06999999999994,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Job Bank Canada. (2026, November 18). Wages in British Columbia (Reference period 2024 – 2025, Labour Force Survey). Government of Canada. https://www.jobbank.gc.ca/wagereport/location/bc"
+        },
+        {
+          "top": 190.35000000000002,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Office of the Parliamentary Budget Officer. (2020, September 29). Economic and fiscal outlook – September 2020. Parliament of Canada. https://distribution- a617274656661637473.pbo- dpb.ca/8059b833d83a3c8eeef55a64fe8229d860c3224f72f87882e6a2689107db9 6cc"
+        },
+        {
+          "top": 269.37,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Province of British Columbia. (2026a, June 17). Employer health tax overview. https://www2.gov.bc.ca/gov/content/taxes/employer-health-tax/employer-health- tax-overview"
+        },
+        {
+          "top": 320.87,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Province of British Columbia. (2026b, June 15). A ministry guide to the Request for Proposals (RFP) and BC Bid solicitation processes. https://www2.gov.bc.ca/assets/gov/bc-procurement- resources/ministry_guide_to_the_rfp.pdf"
+        },
+        {
+          "top": 386.14,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Provincial Agricultural Land Commission. (2026). Buying and owning ALR land: Non- farm use and exclusion rules. Government of British Columbia. https://www.alc.gov.bc.ca/use-of-alr-land/buying-and-owning-land-in-the-alr/"
+        },
+        {
+          "top": 437.41999999999996,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Public Health Agency of Canada. (2022). Canadian biosafety standard (3rd ed., Cat. HP45-7/2022E-PDF). Government of Canada. https://www.canada.ca/en/public- health/services/canadian-biosafety-standards-guidelines/third-edition.html"
+        },
+        {
+          "top": 488.91999999999996,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Public Health Agency of Canada. (2025, February 4). Canadian biosafety standards and guidelines. Government of Canada. https://www.canada.ca/en/public- health/services/canadian-biosafety-standards-guidelines.html"
+        },
+        {
+          "top": 540.19,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Public Health Agency of Canada. (2026, November 11). Advancing wastewater surveillance through cross-border collaboration. Canada Communicable Disease Report, 52(11). https://www.canada.ca/en/public-health/services/reports- publications/canada-communicable-disease-report-ccdr/monthly-issue/2026- 52/issue-11-november-2026/advancing-wastewater-surveillance-cross-border- collaboration.html"
+        },
+        {
+          "top": 633.22,
+          "type": "paragraph",
+          "page": 28,
+          "text": "Renso, K. (2026). CIS 385 course materials: Introduction to project management, process groups, integration, scope, time, cost, quality, human resource, communications, risk, procurement, stakeholder management, review guides, and final project guidelines [PowerPoint slides]. University of the Fraser Valley."
+        },
+        {
+          "top": 73.79999999999995,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley. (n.d.-a). School of Graduate Studies: Dr. Garry Fehr, Associate Vice-President, Research and Graduate Studies. https://www.ufv.ca/graduate-studies/faculty-and-staff/fehr-garry.htm"
+        },
+        {
+          "top": 125.31999999999994,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley. (2025a). Institutional accountability plan and report 2024/25. Government of British Columbia. https://www2.gov.bc.ca/assets/gov/education/post-secondary- education/institution-resources-administration/accountability- framework/iapr/ufv_iapr.pdf"
+        },
+        {
+          "top": 204.35000000000002,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley. (2025b, June 30). Dr. James Mandigo appointed new President and Vice-Chancellor of the University of the Fraser Valley. https://www.newswire.ca/news-releases/dr-james-mandigo-appointed-new- president-and-vice-chancellor-of-the-university-of-the-fraser-valley- 861512703.html"
+        },
+        {
+          "top": 283.37,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley. (2026a). 2026/2027 consolidated budget plan. https://www.ufv.ca/media/assets/budgets--planning/2026-27-Consolidated- Budget-Plan.pdf"
+        },
+        {
+          "top": 334.62,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley Academic Planning and Priorities Committee. (2024, February 28). Public agenda package and Chilliwack conceptual plan. https://www.ufv.ca/media/assets/senate/academic-planning--priorities- committee/agenda-packages-and-minutes/2024/2024_02_28_APPC- PUBLIC_AgendaPackage.pdf"
+        },
+        {
+          "top": 413.64,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley Peace and Reconciliation Centre. (n.d.). After beyond blankets: Stó:lō territory and reconciliation resources. https://www.ufv.ca/peace- and-reconciliation/work/beyond-blankets/after-beyond-blankets/"
+        },
+        {
+          "top": 465.16999999999996,
+          "type": "paragraph",
+          "page": 29,
+          "text": "University of the Fraser Valley Procurement Services. (n.d.). Guide to competitive bidding. https://www.ufv.ca/media/assets/secretariat/policies/Guide-to- Competitive-Bidding.pdf"
+        }
+      ],
+      "page_href": "pages/references.html"
+    }
+  ]
+}
